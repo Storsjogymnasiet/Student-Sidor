@@ -1,32 +1,49 @@
-body{
+
+/* GEMENSAM DESIGN */
+
+body {
     text-align: center;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     background-color: aliceblue;
+    margin: 0;
+    color: #222;
 }
 
-main{
-    
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
 }
+
+/* INDEXSIDAN */
 
 .recipes {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
     justify-items: center;
+    gap: 30px;
 }
 
-hr{
+hr {
     margin-top: 200px;
 }
 
-.bilder{
+.bilder {
     width: 300px;
+    max-width: 100%;
     border-radius: 10px;
     box-shadow: 5px 5px 15px gray;
 }
 
+.text {
+    text-align: center;
+}
+
+/* ÄLDRE CONTAINER / SIDEBAR */
+
 .container {
     display: flex;
-    height: 560px;
+    min-height: 560px;
     padding-left: 0;
 }
 
@@ -51,26 +68,92 @@ hr{
     background-color: aliceblue;
 }
 
-.text{
-    text-align: center;
+/* RECEPTSIDOR */
+
+.recipe-intro {
+    max-width: 850px;
+    margin: 0 auto 40px;
 }
 
-.paj{
-     width: 500px;
+.paj {
+    width: 500px;
+    max-width: 100%;
     border-radius: 10px;
     box-shadow: 5px 5px 15px gray;
-    margin-right: 700px;
+    margin: 20px auto;
 }
 
-.h1{
-    margin-right: 700px;
+.description {
+    max-width: 750px;
+    margin: 25px auto;
     text-align: left;
-}
-
-.h2{
-    margin-left: 700px;
+    line-height: 1.7;
+    font-size: 17px;
 }
 
 .side-by-side {
-    
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 50px;
+    max-width: 1000px;
+    margin: 40px auto;
+    text-align: left;
+}
+
+.ingredients,
+.instructions {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.ingredients h2,
+.instructions h2 {
+    font-size: 26px;
+    margin-top: 0;
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 12px;
+}
+
+.ingredients h3 {
+    margin-top: 25px;
+}
+
+.ingredients p {
+    line-height: 1.5;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 8px;
+}
+
+.instructions li {
+    line-height: 1.7;
+    margin-bottom: 18px;
+}
+
+/* MOBILANPASSNING */
+
+@media (max-width: 750px) {
+
+    .recipes {
+        grid-template-columns: 1fr;
+    }
+
+    .side-by-side {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .container {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: auto;
+    }
+
+    main {
+        padding: 15px;
+    }
+
 }
