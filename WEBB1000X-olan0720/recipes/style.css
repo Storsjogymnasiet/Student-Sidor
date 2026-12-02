@@ -1,6 +1,3 @@
-
-/* GEMENSAM DESIGN */
-
 body {
     text-align: center;
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -14,8 +11,6 @@ main {
     margin: auto;
     padding: 30px;
 }
-
-/* INDEXSIDAN */
 
 .recipes {
     display: grid;
@@ -38,8 +33,6 @@ hr {
 .text {
     text-align: center;
 }
-
-/* ÄLDRE CONTAINER / SIDEBAR */
 
 .container {
     display: flex;
@@ -67,8 +60,6 @@ hr {
     padding: 40px;
     background-color: aliceblue;
 }
-
-/* RECEPTSIDOR */
 
 .recipe-intro {
     max-width: 850px;
@@ -129,31 +120,4 @@ hr {
 .instructions li {
     line-height: 1.7;
     margin-bottom: 18px;
-}
-
-/* MOBILANPASSNING */
-
-@media (max-width: 750px) {
-
-    .recipes {
-        grid-template-columns: 1fr;
-    }
-
-    .side-by-side {
-        grid-template-columns: 1fr;
-        gap: 20px;
-    }
-
-    .container {
-        flex-direction: column;
-    }
-
-    .sidebar {
-        width: auto;
-    }
-
-    main {
-        padding: 15px;
-    }
-
 }
