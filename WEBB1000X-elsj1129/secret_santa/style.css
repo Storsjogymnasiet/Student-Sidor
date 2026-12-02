@@ -1,0 +1,70 @@
+@font-face {
+  font-family: santaFont;
+  src: url(santa.ttf);
+}
+
+body {
+    background-color: #A3B9A5;
+    font-family: santaFont;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    font-size: 1.5rem;
+}
+
+main {
+    width: 80%;
+    margin: 0 auto;
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header h1 {
+    margin-bottom: 0;
+}
+
+h1 {
+    color: #C8102E; 
+}
+
+textarea {
+    font-size: 1rem;
+}
+
+.pair-holder {
+    display: grid;
+    grid-template-columns: 1fr 8fr;
+
+    background-color: #F2F5F1;
+    padding: 0.5rem;
+    border-radius: 12px;
+    font-size: 1rem;
+    gap: 4px;
+    
+    font-size: 1.2rem;
+}
+
+.result {
+    margin: 20vh;
+}
+
+.assignment {
+    background-color: #F2F5F1;
+    text-align: center;
+    padding: 0.5rem;
+    border-radius: 12px;
+    font-size: 1.5rem;
+}
+
+.assignment p {
+    margin: 0;
+}
+
+.assignment h2 {
+    color: #C79A3B;
+    margin-bottom: 0;
+}
