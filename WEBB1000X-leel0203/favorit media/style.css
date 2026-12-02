@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    text-align: center;
+
+    background-color: lightblue;
+
+    padding-top: 5%;
+
+    animation: random 5s infinite; /*Not really random but whatever*/
+}
+
+p {
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+@keyframes random {
+    20% {background-color: lightgreen}
+    40% {background-color: lightgoldenrodyellow}
+    60% {background-color: lightcoral}
+    80% {background-color: lightseagreen}
+    100% {background-color: lightblue}
+}
+
+.flex {
+    display: grid;
+    grid-template-columns: repeat(2);
+    font-size: 25px;
+    font-family:'Courier New', Courier, monospace;
+
+    padding-bottom: 5%;
+
+    width: 50%;
+    margin: 0 auto;
+}
+
+.links {
+    display: flex; 
+    justify-content: center;
+    
+    width: 50%;
+    gap: 20%;
+    margin: 0 auto;
+
+    border: solid black;
+    border-radius: 10px;
+
+    background-color: white;
+}
+
+.tillbaka {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    padding-left: 10px;
+}
+
+.all {
+    display: flex;
+    justify-content: center;
+    
+    width: 30%;
+    gap: 41%;
+
+    margin: 0 auto;
+}
+
+.all img {
+    width: auto;
+    max-width: 70%;
+    object-fit: cover;
+    display: block;
+    
+
+    align-self: flex;
+}
+
+.name {
+    grid-template-columns: repeat(3, 1fr);
+    display: grid;
+    justify-content: center;
+}
