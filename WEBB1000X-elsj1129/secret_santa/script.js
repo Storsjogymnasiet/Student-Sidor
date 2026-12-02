@@ -25,22 +25,22 @@ function setPairHTML(pairs) {
 }
 
 function createURL(giver, receiver) {
-  const payload = JSON.stringify({ giver, receiver });
-  const encoded = toBase64(payload);
+    const payload = JSON.stringify({ giver, receiver });
+    const encoded = toBase64(payload);
 
-  const nextUrl = new URL("/secret_santa/result.html", window.location.origin);
-  nextUrl.searchParams.set("encodedURL", encoded);
+    const nextUrl = new URL("secret_santa/result.html", window.location.href);
+    nextUrl.searchParams.set("encodedURL", encoded);
 
-  return nextUrl.toString();
+    return nextUrl.toString();
 }
 
 function toBase64(text) {
-  const bytes = new TextEncoder().encode(text);
-  let binary = "";
-  for (const byte of bytes) {
-    binary += String.fromCharCode(byte);
-  }
-  return btoa(binary);
+    const bytes = new TextEncoder().encode(text);
+    let binary = "";
+    for (const byte of bytes) {
+        binary += String.fromCharCode(byte);
+    }
+    return btoa(binary);
 }
 
 function createPairs(names) {
