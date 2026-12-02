@@ -1,26 +1,34 @@
 header {
-text-align: center;
+  text-align: center;
 }
 
 body {
-    background-color: burlywood;
+  background-color: crimson;
 }
 
 .recept-grid {
   display: grid;
-  grid-template-columns: 1fr 2fr; 
-  gap: 30px;                      
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
   max-width: 1000px;
   margin: auto;
   padding: 20px;
-  background-color: beige;
+  background-color: bisque;
   border-radius: 20px;
+}
+
+.recept-grid * {
+  border-radius: 20px;
+  margin-left: 5px;
 }
 
 .bild img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  border-radius: 8px;
+  border-radius: 10px;
   display: block;
+}
+
+* {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
 }

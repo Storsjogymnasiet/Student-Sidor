@@ -10,6 +10,7 @@ body {
     align-items: center;
     gap: 2rem;
     height: 1000px;
+    background-color: crimson;
 }
 
 main {
@@ -39,5 +40,5 @@ footer {
 }
 
 .fuskbygge {
-    color: white;
+    color: crimson;
 }
