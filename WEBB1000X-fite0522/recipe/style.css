@@ -17,3 +17,8 @@
 main {
     text-align: center;
 }
+main{
+    background-color: rgb(155, 91, 115);
+    color: bisque;
+    margin: 25%;
+}
