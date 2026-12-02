@@ -28,7 +28,7 @@ function createURL(giver, receiver) {
     const payload = JSON.stringify({ giver, receiver });
     const encoded = toBase64(payload);
 
-    const nextUrl = new URL("secret_santa/result.html", window.location.href);
+    const nextUrl = new URL("result.html", window.location.href);
     nextUrl.searchParams.set("encodedURL", encoded);
 
     return nextUrl.toString();
