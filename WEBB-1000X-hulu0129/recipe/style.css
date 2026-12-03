@@ -1,0 +1,71 @@
+header {
+    background-color: rgb(0, 0, 0);
+    color: rgb(255, 255, 255);
+}
+
+
+h1 {
+    text-align: center;
+}
+
+h3 {
+    color: rgb(255, 255, 255);
+}
+
+p {
+    color: rgb(255, 255, 255);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+img {
+    width: 33vw;
+}
+
+
+.recipe-layout {
+    display: grid;
+    grid-template-columns: auto auto;
+}
+
+.recipe {
+    display: flex;
+    flex-direction: row;
+}
+
+.text {
+    display: flex;
+    flex-direction: column;
+
+}
+
+body {
+    background-color: rgb(0, 0, 0);
+}
+
+a {
+    color: rgb(255, 255, 255);
+}
+
+@media only screen and (max-width: 768px) {
+    .cards {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .oak {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .text {
+        order: 1;
+    }
+
+    .recipe-layout {
+        grid-template-columns: 1fr;
+    }
+}
