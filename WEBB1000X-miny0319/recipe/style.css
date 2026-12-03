@@ -1,0 +1,83 @@
+body {
+    color: white;
+    background-color: rgb(56, 56, 56);
+}
+
+a {
+    color: white;
+}
+
+.recipe-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.card img {
+    width: 90%;
+    border-radius: 12px;
+}
+
+a {
+    text-align: center;
+}
+
+h1 {
+    text-align: center;
+}
+
+.card :hover {
+    filter: brightness(1.2);
+}
+
+img {
+    width: 70%;
+    border-radius: 12px;
+}
+
+.side-by-side {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+div {
+    text-align: center;
+}
+
+section {
+    text-align: right;
+}
+
+p {
+    background-color: rgb(22, 143, 194);
+    padding: 4px;
+    border-radius: 8px;
+    width: 45%;
+    text-align: center;
+    margin: auto;
+    margin-bottom: 12px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.text p {
+    margin: auto;
+    margin-bottom: 12px;
+}
+
+@media only screen and (max-width: 768px) {
+    .recipe-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .side-by-side {
+        display: grid;
+        grid-template-columns: 1fr;
+        
+    }
+
+    .text {
+        order: 1;
+    }
+}
