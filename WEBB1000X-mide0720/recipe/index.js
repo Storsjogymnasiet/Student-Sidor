@@ -14,6 +14,21 @@ const popup = {
     }
 };
 
+function detectOS() {
+    const userAgent = window.navigator.userAgent;
+    if (userAgent.indexOf("Win") !== -1) {
+        return "windows";
+    } else if (userAgent.indexOf("Mac") !== -1 || userAgent.indexOf("Darwin") !== -1) {
+        return "mac";
+    } else if (userAgent.indexOf("Linux") !== -1) {
+        return "linux";
+    } else {
+        return "unknown";
+    }
+}
+
+const os = detectOS();
+
 function applyFilter(rawTerm) {
     const searchTerm = rawTerm.trim().toLowerCase();
     let count = 0;
@@ -72,6 +87,11 @@ document.addEventListener("keydown", e => {
 
     popup.closer.addEventListener("click", popup.closeFunction);
     //window.location.body.addEventListener("click", popup.closeFunction);
+    document.body.addEventListener('keydown', function (e) {
+        if (e.key == "Escape") {
+            popup.closeFunction();
+        }
+    });
 
     document.querySelectorAll("section#maträtter > article").forEach(a => {
         a.addEventListener("click", () => {
@@ -86,4 +106,6 @@ document.addEventListener("keydown", e => {
         popup.body.style.visibility = "visible";
         popup.iframe.src = "./recipes/" + hash + ".html";
     }
+
+    searchbox.placeholder = os === "mac" ? " Filter (⌘+K)" : " Filter (Ctrl+K)";
 })();
