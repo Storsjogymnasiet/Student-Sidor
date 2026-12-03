@@ -1,13 +1,19 @@
-main {
+.main-recipe {
+
+    background-color: burlywood;
 
 
+}
+
+
+.imges {
 
     background-color: burlywood;
 }
 
 img {
 
-    width: 70%;
+    width: 80%;
 
 
 }
@@ -20,9 +26,19 @@ a {
 
 p {
 
-    text-align: center;
-    font-size: 200%;
+    text-align: left;
+    font-size: 2em;
 
+    background-color: rosybrown;
+
+    padding: 30px;
+    border-radius: 12px;
+    margin-right: 10%;
+
+}
+
+h2 {
+    font-size: 2em;
 }
 
 body {
@@ -30,15 +46,16 @@ body {
     background-color: brown;
 }
 
-aside {
 
-    background-color: burlywood;
-}
 
 .recipe-grid {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
     justify-content: center;
+
+    background-color: burlywood;
+    margin-left: 30px;
+    margin-right: 30px;
 }
 
 .recipe-structure {
@@ -57,22 +74,122 @@ aside {
     color: black;
 }
 
-.aside-rep {
-     display: grid;
-    grid-template-columns: 1fr 1fr;
 
-}
 
-.recipe-apel{
+.recipe-apel {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
     justify-content: center;
-    
+
 
 }
 
-
-a{
+a {
 
     color: black;
+}
+
+aside {
+    padding: 30px;
+    border-radius: 12px;
+    margin-right: 10%;
+
+    background-color: burlywood;
+
+}
+
+main {
+    padding: 30px;
+    border-radius: 12px;
+
+
+}
+
+.bild {
+
+    background-color: burlywood;
+}
+
+
+.recipe-ingredienser {
+
+    display: flex;
+}
+
+.box2 {
+
+    background-color: burlywood;
+}
+
+.side-by-side {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+
+    margin-top: 32px;
+}
+
+.side-by-side h2 {
+    text-align: center;
+}
+
+.side-by-side div {
+    background-color: burlywood;
+    border-radius: 12px;
+
+    height: fit-content;
+
+    padding: 0 4%;
+
+}
+
+.side-by-side img {
+    width: 100%;
+    border-radius: 12px;
+    background-color: burlywood;
+
+    padding: 64px;
+
+    box-sizing: border-box;
+}
+
+h1 {
+
+    text-align: center;
+
+}
+
+header {
+
+    background-color: burlywood;
+    border-radius: 12px;
+
+    height: fit-content;
+
+    padding: 0 4%;
+
+    margin-left: 30px;
+    margin-right: 30px;
+
+    margin-top: 20px;
+
+
+
+
+}
+
+@media screen and (max-width: 768px) {
+    .recipe-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .side-by-side {
+        grid-template-columns: 1fr;
+
+    }
+
+    p, .card a, h1 {
+
+        font-size: 1em;
+    }
 }
