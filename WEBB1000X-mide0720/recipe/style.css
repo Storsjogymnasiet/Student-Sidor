@@ -1,11 +1,13 @@
 :root {
     --color-article: #2b2b2b;
     --color-section: #1e1e1e;
+    --border-radius: 2rem;
 }
 
 body,
 html {
-    background: none transparent !important;
+    background: none transparent;
+    background: rgba(0, 0, 0, 0.001) !important;
     color: white;
     font-family: Arial, Helvetica, sans-serif;
 }
@@ -19,4 +21,44 @@ html {
     width: fit-content;
     margin: 2rem auto 0 auto;
     text-align: left;
+}
+
+main {
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto auto;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    object-fit: fill;
+    border-radius: var(--border-radius);
+}
+
+.card {
+    text-align: center;
+    background-color: var(--color-section);
+    border-radius: var(--border-radius);
+    padding: 1rem;
+    width: 90%;
+}
+
+.desc {
+    font-size: 1.5rem;
+}
+
+#steps {
+    counter-reset: section;
+}
+
+#steps>.card {
+    counter-increment: section;
+    position: relative;
+}
+
+#steps>.card::before {
+    content: counter(section) ". ";
+    position: absolute;
+    left: 1rem;
 }
