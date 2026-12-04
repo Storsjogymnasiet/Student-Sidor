@@ -3,7 +3,9 @@ body{
     background-color: rgb(40, 40, 40);
 }
 
-
+nav{
+    text-align: center;
+}
 
 h1{
     text-align: center;

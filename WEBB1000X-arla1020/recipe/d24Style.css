@@ -2,6 +2,20 @@ body{
     background-color: rgb(40, 40, 40);
 }
 
+header{
+    background-color: black;
+    text-align: center;
+}
+
+hr{
+    background-color: black;
+}
+
+h1{
+    color: red;
+    text-align: center;
+}
+
 h2{
     color: red;
 }
