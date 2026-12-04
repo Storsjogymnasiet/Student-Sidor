@@ -1,0 +1,262 @@
+
+/* Hela hemsidan */
+body {
+    background-color: #edf2f7;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #102b46;
+    margin: 0;
+}
+
+/* Sidhuvud */
+header {
+    background-color: #102b46;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+    border-bottom: 5px solid #fecc00;
+    margin-bottom: 35px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 40px;
+    margin: 10px;
+}
+
+header p {
+    color: #c5d5e5;
+    font-size: 17px;
+}
+
+/* Varje fråga */
+section {
+    background-color: white;
+    max-width: 700px;
+    margin: 25px auto;
+    padding: 30px;
+    border-radius: 15px;
+    border-top: 4px solid #006aa7;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+/* Effekt när musen är över frågan */
+section:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Frågenummer */
+h2 {
+    color: #006aa7;
+    font-size: 17px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-top: 0;
+}
+
+/* Frågetext */
+section p {
+    font-size: 19px;
+    font-weight: bold;
+    line-height: 1.5;
+}
+
+/* Dölj de vanliga radioknapparna */
+input[type="radio"] {
+    display: none;
+}
+
+/* Svarsalternativ */
+label {
+    display: block;
+    background-color: #f5f7fa;
+    border: 2px solid #e0e6ed;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* När musen är över ett svar */
+label:hover {
+    background-color: #e8f1fb;
+    border-color: #006aa7;
+    transform: translateX(4px);
+}
+
+/* När ett svar är valt */
+input[type="radio"]:checked + label {
+    background-color: #006aa7;
+    border-color: #006aa7;
+    color: white;
+}
+
+/* Ta bort onödiga radbrytningar */
+section br {
+    display: none;
+}
+
+/* Svarsknappar */
+button {
+    background-color: #102b46;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 14px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    width: 100%;
+    margin-top: 15px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* När musen är över knappen */
+button:hover {
+    background-color: #fecc00;
+    color: #102b46;
+}
+
+/* När man klickar på knappen */
+button:active {
+    transform: scale(0.98);
+}
+
+/* Resultat */
+section p:last-child {
+    text-align: center;
+    font-size: 17px;
+    margin-bottom: 0;
+}
+
+/* Anpassning för mobiltelefoner */
+@media (max-width: 800px) {
+    section {
+        margin: 20px 15px;
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+}
+
+/* Resultatknappen */
+.resultatknapp {
+    max-width: 760px;
+    margin: 40px auto;
+    padding: 15px;
+}
+
+.resultatknapp button {
+    background-color: #fecc00;
+    color: #102b46;
+    font-size: 22px;
+    padding: 20px;
+}
+
+.resultatknapp button:hover {
+    background-color: #102b46;
+    color: white;
+}
+
+/* Resultatsidan */
+#resultatsida {
+    text-align: center;
+}
+
+/* Cirkeldiagram */
+#resultatcirkel {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin: 35px auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#procent {
+    background-color: white;
+    width: 165px;
+    height: 165px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 45px;
+    font-weight: bold;
+}
+
+/* Statistik */
+.resultatstatistik {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+    margin-bottom: 35px;
+}
+
+/* Korrekta svar */
+.ratt {
+    background-color: #e8f5e9;
+    color: #16803c;
+    border-left: 5px solid #23945b;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Felaktiga svar */
+.fel {
+    background-color: #ffebee;
+    color: #c62828;
+    border-left: 5px solid #dc4545;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+/* Sammanställning */
+#sammanstallning {
+    text-align: left;
+}
+
+#sammanstallning p {
+    font-size: 15px;
+    font-weight: normal;
+    margin: 8px 0;
+    text-align: left;
+}
+
+#sammanstallning strong {
+    font-size: 18px;
+}
+
+.resultatstatistik h2 {
+    color: inherit;
+    letter-spacing: 0;
+}
+
+/* Låst svarsknapp */
+button:disabled {
+    background-color: #94a3b8;
+    color: white;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Låsta svarsalternativ */
+input[type="radio"]:disabled + label {
+    cursor: not-allowed;
+    opacity: 0.5;
+    transform: none;
+}
+
+/* Behåll det valda svaret tydligt */
+input[type="radio"]:disabled:checked + label {
+    background-color: #006aa7;
+    border-color: #006aa7;
+    color: white;
+    opacity: 1;
+}

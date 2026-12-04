@@ -1,0 +1,447 @@
+
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+<h1>Vad kan du om Svensk politik?</h1>
+    <section>
+        <h2>Fråga 1</h2>
+        <p>Vem var Sveriges första statsminister?</p>
+
+        <input type="radio" id="statsminister1" name="statsminister">
+        <label for="statsminister1">Per Albin Hansson</label><br>
+
+        <input type="radio" id="statsminister2" name="statsminister">
+        <label for="statsminister2">Louis De Geer</label><br>
+
+        <input type="radio" id="statsminister3" name="statsminister">
+        <label for="statsminister3">Carl Bildt</label><br><br>
+
+        <button type="button" onclick="kontrolleraSvar1()">
+            Svara
+        </button>
+
+        <p id="statsministerResultat"></p>
+    </section>
+
+    <section>
+        <h2>Fråga 2</h2>
+        <p>Hur många ledamöter måste minst rösta nej för att en statsministerkandidat ska nekas?</p>
+
+        <input type="radio" id="omröstning1" name="omröstning">
+        <label for="omröstning1">175</label><br>
+
+        <input type="radio" id="omröstning2" name="omröstning">
+        <label for="omröstning2">100</label><br>
+
+        <input type="radio" id="omröstning3" name="omröstning">
+        <label for="omröstning3">250</label><br><br>
+
+        <button type="button" onclick="kontrolleraSvar2()">
+            Svara
+        </button>
+
+        <p id="omröstningsResultat"></p>
+    </section>
+
+    <section>
+        <h2>Fråga 3</h2>
+        <p>Fredrik Reinfeldt (M) var statsminister mellan 2006 och 2014.
+        Vilka andra partier regerade han tillsammans med?</p>
+
+        <input type="radio" id="ReinfeldtRegering1" name="ReinfeldtRegering">
+        <label for="ReinfeldtRegering1">KD, L och SD</label><br>
+
+        <input type="radio" id="ReinfeldtRegering2" name="ReinfeldtRegering">
+        <label for="ReinfeldtRegering2">MP, C och KD</label><br>
+
+        <input type="radio" id="ReinfeldtRegering3" name="ReinfeldtRegering">
+        <label for="ReinfeldtRegering3">C, FP och KD</label><br><br>
+
+        <button type="button" onclick="kontrolleraSvar3()">
+            Svara
+        </button>
+
+        <p id="ReinfeldtRegeringResultat"></p>
+    </section>
+
+    <section>
+        <h2>Fråga 4</h2>
+        <p>Vilket år infördes enkammarriksdagen i Sverige?</p>
+
+        <input type="radio" id="årförenkammarriksdag1" name="årförenkammarriksdag">
+        <label for="årförenkammarriksdag1">1958</label><br>
+
+        <input type="radio" id="årförenkammarriksdag2" name="årförenkammarriksdag">
+        <label for="årförenkammarriksdag2">1971</label><br>
+
+        <input type="radio" id="årförenkammarriksdag3" name="årförenkammarriksdag">
+        <label for="årförenkammarriksdag3">1982</label><br><br>
+
+        <button type="button" onclick="kontrolleraSvar4()">
+            Svara
+        </button>
+
+        <p id="enkammarriksdagen"></p>
+    </section>
+
+    <section>
+        <h2>Fråga 5</h2>
+        <p>Vem var Sveriges första kvinnliga statsminister?</p>
+
+        <input type="radio" id="förstakvinnligastatsminister1" name="förstakvinnligastatsminister">
+        <label for="förstakvinnligastatsminister1">Anna Lindh</label><br>
+
+        <input type="radio" id="förstakvinnligastatsminister2" name="förstakvinnligastatsminister">
+        <label for="förstakvinnligastatsminister2">Mona Sahlin</label><br>
+
+        <input type="radio" id="förstakvinnligastatsminister3" name="förstakvinnligastatsminister">
+        <label for="förstakvinnligastatsminister3">Magdalena Andersson</label><br><br>
+
+        <button type="button" onclick="kontrolleraSvar5()">
+            Svara
+        </button>
+
+        <p id="förstakvinnligastatsminister"></p>
+    </section>
+    <section>
+        <h2>Fråga 6</h2>
+        <p>Vilken statsminister förknippas främst med begreppet folkhemmet?</p>
+
+        <input type="radio" id="statsministerfolkhem1" name="statsministerfolkhem">
+        <label for="statsministerfolkhemr1">Olof Palme</label><br>
+
+        <input type="radio" id="statsministerfolkhem2" name="statsministerfolkhem">
+        <label for="statsministerfolkhem2">Per Albin Hansson</label><br>
+
+        <input type="radio" id="statsministerfolkhem3" name="statsministerfolkhem">
+        <label for="statsministerfolkhem3">Tage Erlander</label><br><br>
+
+        <button type="button" onclick="kontrolleraSvar6()">
+            Svara
+        </button>
+
+        <p id="statsministerfolkhem"></p>
+    </section>
+   <section>
+        <h2>Fråga 7</h2>
+        <p>Vilken svensk statsminister har suttit längst sammanhängande tid?</p>
+
+        <input type="radio" id="statsministersuttitlängst1" name="statsministersuttitlängst">
+        <label for="statsministersuttitlängst1">Tage Erlander</label><br>
+
+        <input type="radio" id="statsministersuttitlängst2" name="statsministersuttitlängst">
+        <label for="statsministersuttitlängst2">Stefan löfven</label><br>
+
+        <input type="radio" id="statsministersuttitlängst3" name="statsministersuttitlängst">
+        <label for="statsministersuttitlängst3">Göran Persson</label><br><br>
+
+        <button type="button" onclick="kontrolleraSvar7()">
+            Svara
+        </button>
+
+        <p id="statsministersuttitlängst"></p>
+    </section>
+
+
+    <section>
+        <h2>Fråga 8</h2>
+        <p>Hur många ledamöter sitter i Sveriges riksdag?</p>
+
+        <input type="radio" id="ledamoter1" name="ledamoter">
+        <label for="ledamoter1">350</label><br>
+
+        <input type="radio" id="ledamoter2" name="ledamoter">
+        <label for="ledamoter2">349</label><br>
+
+        <input type="radio" id="ledamoter3" name="ledamoter">
+        <label for="ledamoter3">299</label><br><br>
+
+        <button type="button" onclick="kontrolleraSvar8()">
+            Svara
+        </button>
+
+        <p id="ledamoterResultat"></p>
+    </section>
+
+    <section>
+        <h2>Fråga 9</h2>
+        <p>Vilket år blev Sverige medlem i EU?</p>
+
+        <input type="radio" id="eu1" name="eu">
+        <label for="eu1">1995</label><br>
+
+        <input type="radio" id="eu2" name="eu">
+        <label for="eu2">1992</label><br>
+
+        <input type="radio" id="eu3" name="eu">
+        <label for="eu3">1998</label><br><br>
+
+        <button type="button" onclick="kontrolleraSvar9()">
+            Svara
+        </button>
+
+        <p id="euResultat"></p>
+    </section>
+
+    <section>
+        <h2>Fråga 10</h2>
+        <p>Vilken av följande är inte en svensk grundlag?</p>
+
+        <input type="radio" id="grundlag1" name="grundlag">
+        <label for="grundlag1">Regeringsformen</label><br>
+
+        <input type="radio" id="grundlag2" name="grundlag">
+        <label for="grundlag2">Successionsordningen</label><br>
+
+        <input type="radio" id="grundlag3" name="grundlag">
+        <label for="grundlag3">Kommunallagen</label><br><br>
+
+        <button type="button" onclick="kontrolleraSvar10()">
+            Svara
+        </button>
+
+        <p id="grundlagResultat"></p>
+    </section>
+
+    <section>
+        <h2>Fråga 11</h2>
+        <p>Vad hette Centerpartiet före 1957?</p>
+
+        <input type="radio" id="centerpartiet1" name="centerpartiet">
+        <label for="centerpartiet1">Folkpartiet</label><br>
+
+        <input type="radio" id="centerpartiet2" name="centerpartiet">
+        <label for="centerpartiet2">Bondeförbundet</label><br>
+
+        <input type="radio" id="centerpartiet3" name="centerpartiet">
+        <label for="centerpartiet3">Lantmannapartiet</label><br><br>
+
+        <button type="button" onclick="kontrolleraSvar11()">
+            Svara
+        </button>
+
+        <p id="centerpartietResultat"></p>
+    </section>
+
+    <section>
+        <h2>Fråga 12</h2>
+        <p>Vem föreslår en ny statsminister för riksdagen?</p>
+
+        <input type="radio" id="statsministerforslag1" name="statsministerforslag">
+        <label for="statsministerforslag1">Talmannen</label><br>
+
+        <input type="radio" id="statsministerforslag2" name="statsministerforslag">
+        <label for="statsministerforslag2">Kungen</label><br>
+
+        <input type="radio" id="statsministerforslag3" name="statsministerforslag">
+        <label for="statsministerforslag3">Justitieministern</label><br><br>
+
+        <button type="button" onclick="kontrolleraSvar12()">
+            Svara
+        </button>
+
+        <p id="statsministerforslagResultat"></p>
+    </section>
+
+    <section>
+        <h2>Fråga 13</h2>
+        <p>Vilket år fick kvinnor rösta i ett svenskt riksdagsval för första gången?</p>
+
+        <input type="radio" id="rostratt1" name="rostratt">
+        <label for="rostratt1">1909</label><br>
+
+        <input type="radio" id="rostratt2" name="rostratt">
+        <label for="rostratt2">1932</label><br>
+
+        <input type="radio" id="rostratt3" name="rostratt">
+        <label for="rostratt3">1921</label><br><br>
+
+        <button type="button" onclick="kontrolleraSvar13()">
+            Svara
+        </button>
+
+        <p id="rostrattResultat"></p>
+    </section>
+
+    <section>
+        <h2>Fråga 14</h2>
+        <p>Hur många riksdagsledamöter krävs för att väcka ett förslag om misstroendeförklaring?</p>
+
+        <input type="radio" id="misstroende1" name="misstroende">
+        <label for="misstroende1">175</label><br>
+
+        <input type="radio" id="misstroende2" name="misstroende">
+        <label for="misstroende2">35</label><br>
+
+        <input type="radio" id="misstroende3" name="misstroende">
+        <label for="misstroende3">100</label><br><br>
+
+        <button type="button" onclick="kontrolleraSvar14()">
+            Svara
+        </button>
+
+        <p id="misstroendeResultat"></p>
+    </section>
+
+    <section>
+        <h2>Fråga 15</h2>
+        <p>Vem var Sveriges statsminister när Sverige blev medlem i EU?</p>
+
+        <input type="radio" id="eustatsminister1" name="eustatsminister">
+        <label for="eustatsminister1">Ingvar Carlsson</label><br>
+
+        <input type="radio" id="eustatsminister2" name="eustatsminister">
+        <label for="eustatsminister2">Carl Bildt</label><br>
+
+        <input type="radio" id="eustatsminister3" name="eustatsminister">
+        <label for="eustatsminister3">Göran Persson</label><br><br>
+
+        <button type="button" onclick="kontrolleraSvar15()">
+            Svara
+        </button>
+
+        <p id="eustatsministerResultat"></p>
+    </section>
+
+    <section>
+        <h2>Fråga 16</h2>
+        <p>Hur stor är den nationella riksdagsspärren?</p>
+
+        <input type="radio" id="riksdagssparr1" name="riksdagssparr">
+        <label for="riksdagssparr1">3 procent</label><br>
+
+        <input type="radio" id="riksdagssparr2" name="riksdagssparr">
+        <label for="riksdagssparr2">5 procent</label><br>
+
+        <input type="radio" id="riksdagssparr3" name="riksdagssparr">
+        <label for="riksdagssparr3">4 procent</label><br><br>
+
+        <button type="button" onclick="kontrolleraSvar16()">
+            Svara
+        </button>
+
+        <p id="riksdagssparrResultat"></p>
+    </section>
+
+    <section>
+        <h2>Fråga 17</h2>
+        <p>Vilket år mördades statsminister Olof Palme?</p>
+
+        <input type="radio" id="palme1" name="palme">
+        <label for="palme1">1984</label><br>
+
+        <input type="radio" id="palme2" name="palme">
+        <label for="palme2">1986</label><br>
+
+        <input type="radio" id="palme3" name="palme">
+        <label for="palme3">1988</label><br><br>
+
+        <button type="button" onclick="kontrolleraSvar17()">
+            Svara
+        </button>
+
+        <p id="palmeResultat"></p>
+    </section>
+
+    <section>
+        <h2>Fråga 18</h2>
+        <p>Hur många grundlagar har Sverige?</p>
+
+        <input type="radio" id="antalgrundlagar1" name="antalgrundlagar">
+        <label for="antalgrundlagar1">4</label><br>
+
+        <input type="radio" id="antalgrundlagar2" name="antalgrundlagar">
+        <label for="antalgrundlagar2">3</label><br>
+
+        <input type="radio" id="antalgrundlagar3" name="antalgrundlagar">
+        <label for="antalgrundlagar3">5</label><br><br>
+
+        <button type="button" onclick="kontrolleraSvar18()">
+            Svara
+        </button>
+
+        <p id="antalgrundlagarResultat"></p>
+    </section>
+
+    <section>
+        <h2>Fråga 19</h2>
+        <p>Vem blev statsminister efter riksdagsvalet 1976?</p>
+
+        <input type="radio" id="val1976_1" name="val1976">
+        <label for="val1976_1">Olof Palme</label><br>
+
+        <input type="radio" id="val1976_2" name="val1976">
+        <label for="val1976_2">Gösta Bohman</label><br>
+
+        <input type="radio" id="val1976_3" name="val1976">
+        <label for="val1976_3">Thorbjörn Fälldin</label><br><br>
+
+        <button type="button" onclick="kontrolleraSvar19()">
+            Svara
+        </button>
+
+        <p id="val1976Resultat"></p>
+    </section>
+
+    <section>
+        <h2>Fråga 20</h2>
+        <p>Hur ändras normalt en svensk grundlag?</p>
+
+        <input type="radio" id="andraGrundlag1" name="andraGrundlag">
+        <label for="andraGrundlag1">Genom ett regeringsbeslut</label><br>
+
+        <input type="radio" id="andraGrundlag2" name="andraGrundlag">
+        <label for="andraGrundlag2">Genom två likalydande riksdagsbeslut med ett riksdagsval emellan</label><br>
+
+        <input type="radio" id="andraGrundlag3" name="andraGrundlag">
+        <label for="andraGrundlag3">Genom ett beslut av statschefen</label><br><br>
+
+        <button type="button" onclick="kontrolleraSvar20()">
+            Svara
+        </button>
+
+        <p id="andraGrundlagResultat"></p>
+    </section>
+<div class="resultatknapp">
+    <button onclick="visaResultat()">Visa mitt resultat</button>
+</div>
+
+<section id="resultatsida" style="display: none;">
+
+    <h1>Ditt quizresultat</h1>
+
+    <div id="resultatcirkel">
+        <span id="procent"></span>
+    </div>
+
+    <div class="resultatstatistik">
+        <div class="ratt">
+            <h2>Rätt svar</h2>
+            <p id="antalRatt"></p>
+        </div>
+
+        <div class="fel">
+            <h2>Fel svar</h2>
+            <p id="antalFel"></p>
+        </div>
+    </div>
+
+    <h2>Sammanställning av dina svar</h2>
+
+    <div id="sammanstallning"></div>
+
+    <button onclick="location.reload()">Gör om quizet</button>
+
+</section>
+</body>
+
+</html>
