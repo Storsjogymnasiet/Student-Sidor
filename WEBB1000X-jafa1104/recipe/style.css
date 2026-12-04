@@ -7,12 +7,15 @@ body {
     grid-template-columns: 1fr 1fr;
 
     justify-items: center;
+    color: white;
 }
 
 .food-box {
     width: 100%;
     text-align: center;
     background-image: url(https://img.huffingtonpost.com/asset/618c7c452100002f826fef95.jpeg?ops=scalefit_500_noupscale);
+    color: white;
+    
 }
 
 .food-box img {
@@ -24,8 +27,16 @@ body {
     grid-template-columns: 1fr 1fr;
     background-image: url(https://img.huffingtonpost.com/asset/618c7c452100002f826fef95.jpeg?ops=scalefit_500_noupscale);
     justify-items: center;
+    color: white;
 }
 
 .recipe-layout img {
     width: 100%;
+}
+a{
+    color: red;
+}
+main{ 
+
+    text-align: center;
 }
