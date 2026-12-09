@@ -1,3 +1,6 @@
+const resultHolder = document.getElementById("resultHolder")
+const resultText = document.getElementById("resultText")
+
 
 function checkAnswers() {
     const name = document.getElementById("name1")
@@ -10,5 +13,20 @@ function checkAnswers() {
     if (name.checked) {
         points++;
     }
+
+    if (rudolf.checked) {
+        points++;
+    }
+
+    if (reindeer.value == 9) {
+        points++;
+    }
+
+    if (nisse.value == 8000000) {
+        points++;
+    }
+
+    resultHolder.style.display = "block";
+    resultText.textContent = `Du fick ${points}st rätt!`
     
 }

@@ -28,6 +28,7 @@
                 <span>Konny Kronofogde</span>
             </div>
         </section>
+        <hr>
         <section>
             <h2>Fråga 2</h2>
             <p>Varför har rudolf en röd näsa?</p>
@@ -42,22 +43,30 @@
                 <span>Han har ett onaturligt stort blodflöde i näsan</span>
             </div>
         </section>
+        <hr>
         <section>
             <h2>Fråga 3</h2>
             <p>Hur många renar har tomten?</p>
             <div>
-                <input type="number" name="reindeer" id="reindeer"> // 9
+                <input type="number" name="reindeer" id="reindeer">
             </div>
         </section>
+        <hr>
         <section>
             <h2>Fråga 4</h2>
             <p>Hur många tomtenissar har tomten?</p>
             <div>
-                <input type="number" name="nisse" id="nisse"> // 8 000 000
+                <input type="number" name="nisse" id="nisse">
             </div>
         </section>
+        <hr>
 
         <button onclick="checkAnswers()">Lämna in</button>
+
+        <section id="resultHolder" style="display: none;">
+            <h2>Resultat</h2>
+            <p id="resultText">Du fick xst rätt!</p>
+        </section>
     </main>
 </body>
 

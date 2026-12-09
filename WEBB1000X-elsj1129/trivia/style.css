@@ -38,3 +38,24 @@ h2 {
     margin-top: 0.5rem;
     color: #3B2314;
 }
+
+hr {
+    border: 1px solid #095440;
+}
+
+button {
+    background-color: #095440;
+    border: none;
+    color: rgb(219, 208, 208);
+    padding: 1rem;
+    font-size: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+    margin: 0 auto;
+    display: block;
+}
+
+button:hover {
+    filter: brightness(1.1);
+    cursor: pointer;
+}
