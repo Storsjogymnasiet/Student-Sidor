@@ -1,0 +1,40 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    background-color: #FDF8F2;
+    color: #0a0704;
+
+    background-image: url("https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Fwallpapers.com%2Fimages%2Fhd%2Ffestive-christmas-background-art-u82zavbd03y9zyw7.jpg&f=1&nofb=1&ipt=4004c1fd17ac141f268b95f63b370d4b441dbcf59fc857ec3185bba604511f8f&ipo=images");
+    background-size: cover;
+
+    font-size: 1.5rem;
+}
+
+main {
+    background-color: #c7525f;
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: #3B2314 3px 3px 3px;
+
+    margin-bottom: 5vh;
+}
+
+h1 {
+    text-align: center;
+    color: #3B2314;
+
+    text-shadow:
+    0 0 4px #ffffff,
+    0 0 12px #22c55e,
+    0 0 26px #16a34a,
+    0 0 44px #ef4444,
+    0 0 64px #b91c1c;
+
+}
+
+h2 {
+    margin-top: 0.5rem;
+    color: #3B2314;
+}

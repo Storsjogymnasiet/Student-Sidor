@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>Trivia</h1>
+    </header>
+    <main>
+        <section>
+            <h2>Fråga 1</h2>
+            <p>Vad heter tomten?</p>
+            <div>
+                <input type="radio" name="name" id="name1">
+                <span>Sigge Grötman</span>
+                <br>
+                <input type="radio" name="name" id="name2">
+                <span>Kevin Kaktus</span>
+                <br>
+                <input type="radio" name="name" id="name3">
+                <span>Konny Kronofogde</span>
+            </div>
+        </section>
+        <section>
+            <h2>Fråga 2</h2>
+            <p>Varför har rudolf en röd näsa?</p>
+            <div>
+                <input type="radio" name="rudolf" id="rudolf1">
+                <span>Han blev slagen mycket som barn</span>
+                <br>
+                <input type="radio" name="rudolf" id="rudolf2">
+                <span>Den är kall från kylan</span>
+                <br>
+                <input type="radio" name="rudolf" id="rudolf3">
+                <span>Han har ett onaturligt stort blodflöde i näsan</span>
+            </div>
+        </section>
+        <section>
+            <h2>Fråga 3</h2>
+            <p>Hur många renar har tomten?</p>
+            <div>
+                <input type="number" name="reindeer" id="reindeer"> // 9
+            </div>
+        </section>
+        <section>
+            <h2>Fråga 4</h2>
+            <p>Hur många tomtenissar har tomten?</p>
+            <div>
+                <input type="number" name="nisse" id="nisse"> // 8 000 000
+            </div>
+        </section>
+
+        <button onclick="checkAnswers()">Lämna in</button>
+    </main>
+</body>
+
+</html>

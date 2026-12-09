@@ -46,6 +46,8 @@ textarea {
     gap: 4px;
     
     font-size: 1.2rem;
+
+    box-shadow: black 1px 1px 1px;
 }
 
 .result {
@@ -58,6 +60,8 @@ textarea {
     padding: 0.5rem;
     border-radius: 12px;
     font-size: 1.5rem;
+
+    box-shadow: black 1px 1px 1px;
 }
 
 .assignment p {
