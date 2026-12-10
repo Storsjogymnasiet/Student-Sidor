@@ -4,6 +4,7 @@ body {
 
 h1 {
     text-align: center;
+    color: rgb(15, 118, 41);
 }
 
 .recipe-grid {
@@ -26,5 +27,22 @@ h1 {
 }
 
 a {
-    color: rgb(1, 186, 48);
+    color: rgb(15, 118, 41);
+}
+ul{
+     color: rgb(15, 118, 41);
+}
+li{
+     color: rgb(15, 118, 41);
+}
+h3{
+     color: rgb(15, 118, 41);
+}
+h2{
+     color: rgb(15, 118, 41);
+}
+
+.center {
+    display: block;
+    margin: 0 auto;
 }
