@@ -1,0 +1,13 @@
+body {
+    background-image: url(image/xp.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: #ffffff;
+    margin: 0;
+}
+
+img {
+    margin-top: 1093px;
+    width: 1945px;
+}
