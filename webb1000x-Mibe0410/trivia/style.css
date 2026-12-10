@@ -1,0 +1,94 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+
+
+    background-image: url(https://wallpapers.com/images/hd/cute-christmas-tree-3bbu9o7w1l55ifs8.jpg);
+
+
+    font-size: 2EM;
+}
+
+main {
+    background-color: brown;
+    padding: 2rem;
+    border-radius: 12px;
+
+
+    margin-bottom: 5vh;
+
+    font-size: 0.8em;
+}
+
+
+section {
+    padding: 30px;
+    border-radius: 12px;
+    background-color: burlywood;
+
+
+}
+
+header{
+
+    background-color: burlywood;
+    border-color: brown;
+    border-radius: 12px;
+    padding: 30px;
+    
+
+}
+
+
+
+
+h1 {
+    text-align: center;
+    color: brown;
+    font-size: 1em;
+
+}
+
+h2 {
+    margin-top: 1em;
+    color: brown;
+    
+}
+
+hr {
+    border: 1px solid brown;
+}
+
+p{
+
+    color: brown;
+   
+
+}
+
+input, span{
+
+    color: brown;
+   
+}
+
+button {
+    background-color: burlywood;
+    border: none;
+
+    padding: 1rem;
+    font-size: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+    margin: 0 auto;
+    display: block;
+
+    margin-bottom: 30px;
+}
+
+button:hover {
+    filter: brightness(1.1);
+    cursor: pointer;
+}

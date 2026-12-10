@@ -1,0 +1,109 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=
+    , initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+
+<body>
+
+    <header>
+
+        <h1>Trivia</h1>
+
+    </header>
+
+    <main>
+
+        <section>
+
+            <h2>Fråga 1</h2>
+
+            <p> Vart bor timten?</p>
+
+            <div>
+
+                <input type="radio" name="name" id="name1"> <span>Nordpolen</span>
+
+                <br>
+
+                <input type="radio" name="name" id="name2"> <span>Sydpolen</span>
+
+                <br>
+
+                <input type="radio" name="name" id="name3"> <span>Med din mamma</span>
+
+            </div>
+
+        </section>
+
+        <hr>
+
+        <section>
+
+            <h2>Fråga 2</h2>
+            <p>Vem är tomten gift med?</p>
+
+            <div>
+
+                <input type="radio" name="gift" id="question2.1"> <span>Erika Kirk</span>
+                <br>
+
+                <input type="radio" name="gift" id="question2.2"> <span>Majamärta Dromberg</span>
+
+                <br>
+
+                <input type="radio" name="gift" id="question2.3">
+
+                <span>Tomtemor</span>
+            </div>
+
+        </section>
+
+        <hr>
+
+        <section>
+
+            <h2>Fråga 3</h2>
+
+            <p>Hur många könssjukdomar har tomten?</p>
+
+            <div>
+
+                <input type="number" name="könssjukdomar" id="könssjukdomar">
+            </div>
+
+        </section>
+
+        <hr>
+
+        <section>
+
+            <h2>Fråga 4</h2>
+
+            <p>Vad är tomtens bodycount?</p>
+
+            <div>
+                <input type="number" name="bodycount" id="bodycount">
+            </div>
+        </section>
+
+        <hr>
+
+        <button onclick="checkAnswers()">Lämna in</button>
+
+        <section id="resultHolder" style="display: none;">
+            <h2>Resultat</h2>
+            <p id="resultText">Du fick xst rätt!</p>
+        </section>
+    </main>
+
+
+</body>
+
+</html>

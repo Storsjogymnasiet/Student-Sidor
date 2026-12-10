@@ -1,11 +1,11 @@
 h1 {
-    color: red;
+    color: burlywood;
     text-align: center;
 
 }
 
 body {
-    background-color: black;
+    background-color: brown;
 
     height: 100%;
 }
@@ -15,7 +15,7 @@ a {
 
     width: 50%;
 
-    color: red;
+    color: burlywood;
 
     display: flex;
 
@@ -36,7 +36,7 @@ a {
     display: flex;
     height: 100%;
 
-    border-color: orange;
+    border-color: burlywood;
     border-style: solid;
     border-width: 3px;
     border-bottom: 0;
@@ -45,7 +45,7 @@ a {
 
 aside {
     border-style: solid;
-    border-color: orange;
+    border-color: burlywood;
     border-width: 3px;
 
     border-top: 0;
@@ -67,6 +67,11 @@ main {
 
 main div {
     text-align: center;
+    background-color: burlywood;
+    padding: 30px;
+    border-radius: 12px;
+    margin-top: 20px;
+    margin-left: 20px;
 }
 
 main img {
@@ -83,10 +88,11 @@ img {
 
 h3 {
 
-    color: limegreen;
+    color: brown;
 
     text-align: center;
     margin-left: 6px;
+    font-size: 1em;
 
 
 }
@@ -98,5 +104,6 @@ nav {
 
 @media screen and (max-width: 768px) {
 
+   
     
 }
