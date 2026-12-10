@@ -1,0 +1,9 @@
+@import url(../files/style.css);
+
+main {
+    width: fit-content;
+    margin: auto;
+    padding: 3rem;
+    background-color: firebrick;
+    border-radius: var(--border-radius);
+}

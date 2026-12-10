@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="sv">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css" />
+        <link rel="shortcut icon" type="image/png" href="../files/icon.png" />
+        <title>Quiz</title>
+        <script defer src="script.js"></script>
+    </head>
+    <body>
+        <main>
+            <h1>Fråga 1</h1>
+            <p>Vad heter tomten?</p>
+            <div>
+                <input type="radio" name="q1" class="radio-correct"><span>Sigge Grötman</span><br>
+                <input type="radio" name="q1"><span>Kevin Kaktus</span><br>
+                <input type="radio" name="q1"><span>Konny Kronofogde</span><br>
+            </div>
+            <hr>
+            <h1>Fråga 2</h1>
+            <p>Varför har rudolf en röd näsa?</p>
+            <div>
+                <input type="radio" name="q2"><span>Han blev slagen mycket som barn</span><br>
+                <input type="radio" name="q2"><span>Den är kall från kylan</span><br>
+                <input type="radio" name="q2" class="radio-correct"><span>Han har ett onaturligt stort blodflöde i näsan</span><br>
+            </div>
+            <hr>
+            <h1>Fråga 3</h1>
+            <p>Hur många renar har tomten?</p>
+            <div>
+                <input type="number" class="number-question" data-answer=9>
+            </div>
+            <hr>
+            <h1>Fråga 4</h1>
+            <p>Hur många tomtenissar har tomten?</p>
+            <div>
+                <input type="number" class="number-question" data-answer=8000000>
+            </div>
+            <hr>
+            <h1>Resultat</h1>
+            <button class="center-object" onclick="checkAnswers()">Lämna in</button>
+            <p id="result">Tryck på "Lämna in" för att få ett resultat.</p>
+        </main>
+    </body>
+</html>
