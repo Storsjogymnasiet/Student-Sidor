@@ -1,0 +1,14 @@
+body{
+    background-image: url("jul.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+h1{
+    color: rgb(255, 255, 255);
+}
+p{
+    color: red;
+}
+h2{
+    color: red;
+}
