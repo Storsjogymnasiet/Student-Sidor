@@ -70,11 +70,15 @@ a {
     margin-right: 10%;
     margin-bottom: 20px;
     border-radius: 25px;
+
+    
 }
 
 .recipe-description-leftinfo {
-    text-align: lefts;
+    text-align: left;
     background-color: #28301C;
+    padding-left: 25px;
+    padding-right: 25px;
 
     padding-top: 20px;
     padding-bottom: 20px;
@@ -82,4 +86,41 @@ a {
     margin-right: 10%;
     margin-bottom: 20px;
     border-radius: 25px;
+
 }
+
+.recipe-description img {
+    width: 16px;
+}
+
+button {
+    background-color: #564e14;
+    color: white;
+    text-decoration: none;
+    padding: 8px 16px;
+    border: none;
+    border-radius: 15px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+
+    gap: 8px; 
+
+    margin-top: 20px;
+}
+
+.buttons img{
+    width: 32px;
+    margin: 0;
+}
+
+.stars img {
+    width: 32px;
+}
+
