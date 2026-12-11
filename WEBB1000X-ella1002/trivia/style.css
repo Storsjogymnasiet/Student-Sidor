@@ -6,7 +6,7 @@ body{
     height: 33%;
     width: 100%;
     position: fixed;
-    background-color: crimson;
+    background-color: lime;
     z-index: -1;
     top: 0%;
 }
@@ -14,7 +14,7 @@ body{
     height: 33%;
     width: 100%;
     position: fixed;
-    background-color:limegreen;
+    background-color:azure;
     z-index: -1;
     top: 33%;
 }
@@ -22,14 +22,14 @@ body{
     height: 34%;
     width: 100%;
     position: fixed;
-    background-color:azure;
+    background-color:crimson;
     z-index: -1;
     top: 66%;
 }
 
 .front{
     width: 600px;
-    height: 920px;
+    height: 700px;
     margin: 0 auto;
     background-color: red;
     border: solid 7px black;
@@ -37,4 +37,22 @@ body{
 .trivia{
     font-size: 30px;
     text-align: center;
+}
+
+h2{
+    font-size: 25px;
+    text-shadow: 2px 2px 2px black;
+}
+span{
+    font-size: 20px;
+}
+p{
+    font-size: 20px;
+}
+.count{
+    visibility: hidden;
+}
+button{
+    font-size: 20px;
+    background-color: lime;
 }

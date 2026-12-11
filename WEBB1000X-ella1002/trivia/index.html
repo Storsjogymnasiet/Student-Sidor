@@ -18,10 +18,48 @@
     
     <div class="front"> 
         <h2>Fråga num 1.</h2>
-        <p>Vilken dag av december är julafton firad på.</p>
-        <input type="checkbox" text = "21 Dec">
-        <input type="checkbox" text = "24 Dec">
-        <input type="checkbox" text = "25 Dec">
+        <p>Vilken dag av december är julafton firad på?</p>
+        <input id="1" type="radio" name = "jul">
+        <span>21 Dec </span>
+        <br>
+        <input id="2" type="radio" name = "jul">
+        <span>24 Dec </span>
+        <br>
+        <input id="3" type="radio" name = "jul">
+        <span>25 Dec </span>
+        <hr>
+
+        <h2>Fråga num 2.</h2>
+        <p>Vad brukar ges ut på julen/julafton?</p>
+        <input id="4" type="radio" name = "jul 2.0">
+        <span>Presenter</span>
+        <br>
+        <input id="5" type="radio" name = "jul 2.0">
+        <span>Mobil abbonemang </span>
+        <br>
+        <input id="6" type="radio" name = "jul 2.0">
+        <span>Ica kvitto</span>
+        <hr>
+
+        <h2>Fråga num 3.</h2>
+        <p>Vad gör Elias på jullovet?</p>
+        <input id="7" type="radio" name = "jul 3.0">
+        <span>spendera tid med hans familjer</span>
+        <br>
+        <input id="8" type="radio" name = "jul 3.0">
+        <span>Ute och cyklar för nån anledning </span>
+        <br>
+        <input id="9" type="radio" name = "jul 3.0">
+        <span>ruttnar i sitt rum/stuga </span>
+        <hr>
+
+        <button class="butt" onclick="Svar()">Lämna in</button>
+
+        <div class="count" >
+            <hr>
+            <h2 id="count">Antal rätt: </h2>
+        </div>
+
     </div>
     
     
