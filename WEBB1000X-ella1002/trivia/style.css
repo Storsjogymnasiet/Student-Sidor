@@ -1,0 +1,40 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.yksi{
+    height: 33%;
+    width: 100%;
+    position: fixed;
+    background-color: crimson;
+    z-index: -1;
+    top: 0%;
+}
+.kaksi{
+    height: 33%;
+    width: 100%;
+    position: fixed;
+    background-color:limegreen;
+    z-index: -1;
+    top: 33%;
+}
+.kolme{
+    height: 34%;
+    width: 100%;
+    position: fixed;
+    background-color:azure;
+    z-index: -1;
+    top: 66%;
+}
+
+.front{
+    width: 600px;
+    height: 920px;
+    margin: 0 auto;
+    background-color: red;
+    border: solid 7px black;
+}
+.trivia{
+    font-size: 30px;
+    text-align: center;
+}

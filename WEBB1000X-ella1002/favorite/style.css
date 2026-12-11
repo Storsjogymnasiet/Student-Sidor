@@ -1,0 +1,38 @@
+a{
+    color:rgb(120, 25, 40);
+    font-size: larger;
+}
+
+body {
+    background-color: pink;
+    color:rgb(120, 25, 40)
+
+}
+
+main{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr ;
+
+    justify-items: center;
+    text-align: center;
+    
+}
+
+header{
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.card {
+
+}
+
+.card img {
+    width: 400px;
+    height: 600px;
+}
