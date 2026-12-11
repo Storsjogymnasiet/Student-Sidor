@@ -1,0 +1,129 @@
+
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #FDF8F2;
+    color: #eac403;
+    background-image: url(thetrioin2026.png);
+    background-size: cover;
+    font-size: 1.5rem;
+    background-attachment: fixed;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+
+
+head {
+    display: none;
+}
+
+header {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+
+h1 {
+    text-align: center;
+    color: #117b93;
+    text-shadow: 0 0 4px #ffffff, 0 0 12px #22c55e, 0 0 26px #16a34a, 0 0 44px #ef4444, 0 0 64px #b91c1c;
+}
+
+
+h1 {
+    display: block;
+    font-size: 2em;
+    margin-block-start: 0.67em;
+    margin-block-end: 0.67em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+}
+
+
+
+
+section {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+
+h2 {
+    margin-top: 0.5rem;
+    color: #872213;
+}
+
+h2 {
+    display: block;
+    font-size: 1.5em;
+    margin-block-start: 0.83em;
+    margin-block-end: 0.83em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    font-weight: bold;
+    unicode-bidi: isolate;
+}
+
+p {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+
+div {
+    display: block;
+    unicode-bidi: isolate;
+}
+
+hr {
+    border: 1px solid #095440;
+}
+
+hr {
+    display: block;
+    margin-block-start: 0.5em;
+    margin-block-end: 0.5em;
+    margin-inline-start: auto;
+    margin-inline-end: auto;
+    color: gray;
+    unicode-bidi: isolate;
+    overflow: hidden;
+    border-style: inset;
+    border-width: 1px;
+}
+
+button {
+    background-color: #095440;
+    border: none;
+    color: rgb(219, 208, 208);
+    padding: 1rem;
+    font-size: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+    margin: 0 auto;
+    display: block;
+}
+
+main {
+    background-color: #208b4b;
+    opacity: 0.85;
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: #3B2314 3px 3px 3px;
+    margin-bottom: 5vh;
+    width: 300px;
+}
+
+main {
+    display: block;
+    unicode-bidi: isolate;
+}

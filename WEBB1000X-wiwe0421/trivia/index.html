@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <style></style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Trivia 2026</h1>
+    </header>
+
+    <main>
+        <section>
+            <h2>Fråga 1</h2>
+            <p>Vart bor The Grinch</p>
+            <div>
+                <input type="radio" name="place" id="place1">
+                <span>Tel Aviv</span>
+                <br>
+                <input type="radio" name="place" id="place2">
+                <span>Östersund</span>
+                <br>
+                <input type="radio" name="place" id="place3">
+                <span>Whoville</span>
+            </div>
+        </section>
+        <hr>
+        <section>
+            <h2>Fråga 2</h2>
+            <p>Vart bor Jultomten?</p>
+            <div>
+                <input type="radio" name="otherPlace" id="otherPlace1">
+                <span>BRAZIL</span>
+                <br>
+                <input type="radio" name="otherPlace" id="otherPlace2">
+                <span>Rosengård</span>
+                <br>
+                <input type="radio" name="otherPlace" id="otherPlace3">
+                <span>Finland</span>
+            </div>
+        </section>
+        <hr>
+        <section>
+            <h2>Fråga 3</h2>
+            <p>Hur många liter julmust köps under julen?</p>
+            <div>
+                <input type="number" name="liters" id="liters">
+            </div>
+        </section>
+        <hr>
+        <button onclick="checkAnswers()">Lämna in</button>
+        <section id="resultHolder" style="display: none;">
+            <h2>RESULT</h2>
+            <p id="resultText">Du fick xst rätt!</p>
+
+        </section>
+    </main>
+
+
+
+</body>
+
+</html>
