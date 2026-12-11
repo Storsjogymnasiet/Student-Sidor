@@ -79,3 +79,35 @@ resetBtn.addEventListener('click', () => {
 });
 
 startgame();
+
+
+
+
+let records = JSON.parse(
+    localStorage.getItem("gameRecords")
+) || [];
+
+
+function saveGame(player, score) {
+    records.push({
+        player: player,
+        score: score,
+        date: new Date().toLocaleString()
+    });
+
+    localStorage.setItem(
+        "gameRecords",
+        JSON.stringify(records)
+    );
+}
+
+
+function getLeaderboard() {
+    return [...records]
+        .sort((a, b) => b.score - a.score)
+        .slice(0, 10);
+}
+
+
+
+

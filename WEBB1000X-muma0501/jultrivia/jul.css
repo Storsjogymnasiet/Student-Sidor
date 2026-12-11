@@ -1,0 +1,92 @@
+body {
+    background-color: rgb(197, 12, 203);
+    color: rgb(237, 238, 238);
+    font-family: monospace;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: unset;
+    font-size: medium;
+    align-items: center;
+    height: auto;
+    margin: auto;
+}
+
+header{
+background-color: rgb(10, 3, 8);
+    border-bottom: 4px solid rgb(172, 104, 161);
+    padding: 20px;
+}
+
+h3{
+    margin: auto;
+    color: rgb(255, 255, 255);
+}
+
+.container{
+    max-width: 600px;
+    margin: 25px auto;
+    padding: 15px;
+}
+
+.account-section,
+.jul-box{
+    background-color: black;
+    color: cornflowerblue;
+    padding: 18px;
+    margin-bottom: 18px;
+    border-radius: 8px ;
+    border-left: 6px solid none ;
+}
+
+.julen-box h2{
+    margin: auto;
+    color: black;
+}
+.julen-box label{
+    display: block;
+    margin: 8px;
+    cursor: pointer;
+}
+
+input[type="text"]{
+    padding: 8px;
+    border: 2px solid whitesmoke;
+    border-radius: 4px;
+}
+
+button{
+    background-color: brown;
+    color: whitesmoke;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+
+
+button:hover{
+    background-color: coral;
+    color: black;
+    filter: brightness(2,2,2,2);
+}
+
+
+
+
+#btn-submit{
+    width: 100%;
+    padding:12px ;
+    font: size small;
+}
+
+
+
+#result-text{
+    text-align: center;
+    font-size: small;
+    margin-top: 15px;
+    color: aliceblue;
+}
+
