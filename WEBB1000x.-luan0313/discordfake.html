@@ -1,0 +1,1487 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>MyDiscord</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #313338;
+    color: white;
+    height: 100vh;
+    overflow: hidden;
+}
+
+button,
+input {
+    font: inherit;
+}
+
+/* LOGIN */
+
+.login {
+    position: fixed;
+    inset: 0;
+    background: #313338;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+}
+
+.login-box {
+    width: 380px;
+    background: #2b2d31;
+    padding: 35px;
+    border-radius: 8px;
+    box-shadow: 0 10px 40px #0008;
+}
+
+.login-box h1 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.login-box p {
+    text-align: center;
+    color: #b5bac1;
+    margin-bottom: 20px;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    background: #1e1f22;
+    color: white;
+    margin-bottom: 12px;
+}
+
+.login-box button {
+    width: 100%;
+    border: none;
+    padding: 13px;
+    border-radius: 5px;
+    background: #5865f2;
+    color: white;
+    cursor: pointer;
+}
+
+.login-box button:hover {
+    background: #4752c4;
+}
+
+/* APP */
+
+.app {
+    display: flex;
+    width: 100%;
+    height: 100vh;
+}
+
+/* SERVER LIST */
+
+.servers {
+    width: 72px;
+    background: #1e1f22;
+    padding: 12px;
+    flex-shrink: 0;
+}
+
+.server {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 12px;
+    border-radius: 50%;
+    background: #313338;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 18px;
+    cursor: pointer;
+
+    transition: .2s;
+}
+
+.server:hover,
+.server.active {
+    border-radius: 16px;
+    background: #5865f2;
+}
+
+.server.add {
+    color: #23a559;
+    font-size: 28px;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+    width: 235px;
+    background: #2b2d31;
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+
+.server-title {
+    height: 55px;
+    padding: 18px;
+    font-weight: bold;
+    border-bottom: 1px solid #202225;
+}
+
+.channels {
+    flex: 1;
+    padding: 12px;
+    overflow-y: auto;
+}
+
+.category {
+    color: #949ba4;
+    font-size: 11px;
+    font-weight: bold;
+    margin: 15px 5px 7px;
+}
+
+.channel {
+    color: #b5bac1;
+    padding: 9px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-bottom: 2px;
+}
+
+.channel:hover,
+.channel.active {
+    background: #404249;
+    color: white;
+}
+
+.voice-channel {
+    color: #23a559;
+}
+
+/* USER PANEL */
+
+.user-panel {
+    height: 65px;
+    background: #232428;
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+
+.avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #5865f2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 10px;
+    font-weight: bold;
+    flex-shrink: 0;
+}
+
+.username {
+    font-weight: bold;
+}
+
+.status {
+    font-size: 11px;
+    color: #23a559;
+}
+
+/* MAIN */
+
+.main {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.topbar {
+    height: 55px;
+    display: flex;
+    align-items: center;
+    padding: 0 18px;
+    border-bottom: 1px solid #202225;
+    font-weight: bold;
+}
+
+.hash {
+    color: #949ba4;
+    font-size: 24px;
+    margin-right: 8px;
+}
+
+.chat {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+}
+
+.message {
+    display: flex;
+    margin-bottom: 18px;
+}
+
+.message-avatar {
+    width: 42px;
+    height: 42px;
+    background: #5865f2;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-right: 10px;
+    flex-shrink: 0;
+}
+
+.message-name {
+    font-weight: bold;
+}
+
+.message-time {
+    color: #949ba4;
+    font-size: 11px;
+    margin-left: 7px;
+}
+
+.message-text {
+    color: #dbdee1;
+    margin-top: 4px;
+    word-break: break-word;
+}
+
+.system-message {
+    color: #949ba4;
+    padding: 8px;
+    font-size: 13px;
+}
+
+/* INPUT */
+
+.input-area {
+    padding: 12px 20px 18px;
+}
+
+.input-box {
+    background: #383a40;
+    border-radius: 8px;
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+}
+
+.input-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: white;
+    font-size: 15px;
+}
+
+.send {
+    border: none;
+    background: #5865f2;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.send:hover {
+    background: #4752c4;
+}
+
+/* MEMBERS */
+
+.members {
+    width: 220px;
+    background: #2b2d31;
+    padding: 18px 12px;
+    flex-shrink: 0;
+}
+
+.members-title {
+    color: #949ba4;
+    font-size: 11px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.member {
+    display: flex;
+    align-items: center;
+    padding: 7px;
+    border-radius: 5px;
+}
+
+.member:hover {
+    background: #404249;
+}
+
+.member .avatar {
+    width: 34px;
+    height: 34px;
+    font-size: 12px;
+}
+
+.member-name {
+    flex: 1;
+}
+
+.mic-icon {
+    font-size: 14px;
+}
+
+/* CALL */
+
+.call {
+    position: fixed;
+    left: 327px;
+    right: 235px;
+    bottom: 18px;
+
+    min-height: 280px;
+    max-height: 500px;
+
+    background: #18191c;
+    border: 1px solid #404249;
+    border-radius: 12px;
+
+    padding: 15px;
+
+    box-shadow: 0 15px 50px #0009;
+
+    z-index: 20;
+}
+
+.call-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.call-title {
+    font-weight: bold;
+}
+
+.call-count {
+    color: #949ba4;
+    font-size: 13px;
+}
+
+.call-users {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(150px,1fr));
+    gap: 10px;
+}
+
+.call-user {
+    min-height: 100px;
+    background: #2b2d31;
+    border-radius: 8px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    border: 2px solid transparent;
+}
+
+.call-user.me {
+    border-color: #5865f2;
+}
+
+.call-user.muted {
+    border-color: #ed4245;
+}
+
+.call-avatar {
+    width: 45px;
+    height: 45px;
+    background: #5865f2;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 6px;
+}
+
+.call-name {
+    font-size: 13px;
+}
+
+.call-controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.control {
+    width: 46px;
+    height: 46px;
+    border: none;
+    border-radius: 50%;
+    background: #404249;
+    color: white;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.control:hover {
+    background: #5865f2;
+}
+
+.control.active {
+    background: #5865f2;
+}
+
+.control.muted {
+    background: #ed4245;
+}
+
+.control.leave {
+    background: #ed4245;
+}
+
+.control.leave:hover {
+    background: #b92d30;
+}
+
+/* VIDEO */
+
+.video-area {
+    display: none;
+    margin-bottom: 12px;
+}
+
+.video-area.active {
+    display: block;
+}
+
+.video {
+    width: 100%;
+    max-height: 280px;
+    background: black;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:900px) {
+
+    .members {
+        display: none;
+    }
+
+    .call {
+        left: 320px;
+        right: 15px;
+    }
+}
+
+@media(max-width:650px) {
+
+    .sidebar {
+        width: 190px;
+    }
+
+    .servers {
+        width: 60px;
+    }
+
+    .server {
+        width: 40px;
+        height: 40px;
+    }
+
+    .call {
+        left: 10px;
+        right: 10px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- LOGIN -->
+
+<div class="login" id="login">
+
+    <div class="login-box">
+
+        <h1>MyDiscord</h1>
+
+        <p>Välj ett namn för att börja</p>
+
+        <input
+            id="nameInput"
+            placeholder="Ditt namn..."
+            maxlength="20"
+        >
+
+        <button onclick="startApp()">
+            Gå in
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- APP -->
+
+<div class="app">
+
+    <!-- SERVERS -->
+
+    <div class="servers">
+
+        <div class="server active">
+            D
+        </div>
+
+        <div class="server">
+            🎮
+        </div>
+
+        <div class="server">
+            🚀
+        </div>
+
+        <div class="server">
+            🎵
+        </div>
+
+        <div class="server add">
+            +
+        </div>
+
+    </div>
+
+
+    <!-- SIDEBAR -->
+
+    <div class="sidebar">
+
+        <div class="server-title">
+            My Server
+        </div>
+
+
+        <div class="channels">
+
+            <div class="category">
+                TEXT CHANNELS
+            </div>
+
+            <div
+                class="channel active"
+                onclick="selectChannel('general')"
+            >
+                # general
+            </div>
+
+            <div
+                class="channel"
+                onclick="selectChannel('gaming')"
+            >
+                # gaming
+            </div>
+
+            <div
+                class="channel"
+                onclick="selectChannel('memes')"
+            >
+                # memes
+            </div>
+
+
+            <div class="category">
+                VOICE CHANNELS
+            </div>
+
+            <div
+                class="channel voice-channel"
+                onclick="joinCall('General')"
+            >
+                🔊 General
+            </div>
+
+            <div
+                class="channel voice-channel"
+                onclick="joinCall('Gaming')"
+            >
+                🔊 Gaming
+            </div>
+
+            <div
+                class="channel voice-channel"
+                onclick="joinCall('Chill')"
+            >
+                🔊 Chill
+            </div>
+
+        </div>
+
+
+        <!-- USER -->
+
+        <div class="user-panel">
+
+            <div
+                class="avatar"
+                id="myAvatar"
+            >
+                ?
+            </div>
+
+            <div>
+
+                <div
+                    class="username"
+                    id="myUsername"
+                >
+                    Du
+                </div>
+
+                <div class="status">
+                    ● Online
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- CHAT -->
+
+    <div class="main">
+
+        <div class="topbar">
+
+            <span class="hash">
+                #
+            </span>
+
+            <span id="channelName">
+                general
+            </span>
+
+        </div>
+
+
+        <div
+            class="chat"
+            id="chat"
+        >
+
+            <div class="message">
+
+                <div class="message-avatar">
+                    S
+                </div>
+
+                <div>
+
+                    <span class="message-name">
+                        Server
+                    </span>
+
+                    <span class="message-time">
+                        idag
+                    </span>
+
+                    <div class="message-text">
+                        Välkommen till MyDiscord! 👋
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- MESSAGE INPUT -->
+
+        <div class="input-area">
+
+            <div class="input-box">
+
+                <input
+                    id="messageInput"
+                    placeholder="Skriv ett meddelande..."
+                    maxlength="500"
+                    onkeydown="handleEnter(event)"
+                >
+
+                <button
+                    class="send"
+                    onclick="sendMessage()"
+                >
+                    Skicka
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- MEMBERS -->
+
+    <div class="members">
+
+        <div class="members-title">
+            MEDLEMMAR
+        </div>
+
+        <div id="membersList">
+
+            <div class="member">
+
+                <div class="avatar">
+                    S
+                </div>
+
+                <span class="member-name">
+                    Server
+                </span>
+
+                <span class="mic-icon">
+                    🟢
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- CALL WINDOW -->
+
+<div
+    class="call"
+    id="call"
+    style="display:none"
+>
+
+    <div class="call-header">
+
+        <div class="call-title">
+            🔊 <span id="callName">General</span>
+        </div>
+
+        <div
+            class="call-count"
+            id="callCount"
+        >
+            1 person
+        </div>
+
+    </div>
+
+
+    <!-- VIDEO -->
+
+    <div
+        class="video-area"
+        id="videoArea"
+    >
+
+        <video
+            class="video"
+            id="video"
+            autoplay
+            muted
+        ></video>
+
+    </div>
+
+
+    <!-- USERS -->
+
+    <div
+        class="call-users"
+        id="callUsers"
+    >
+
+    </div>
+
+
+    <!-- CONTROLS -->
+
+    <div class="call-controls">
+
+        <button
+            class="control"
+            id="muteButton"
+            onclick="toggleMute()"
+            title="Mikrofon"
+        >
+            🎤
+        </button>
+
+        <button
+            class="control"
+            id="cameraButton"
+            onclick="toggleCamera()"
+            title="Kamera"
+        >
+            📹
+        </button>
+
+        <button
+            class="control"
+            id="screenButton"
+            onclick="toggleScreen()"
+            title="Stream"
+        >
+            🖥️
+        </button>
+
+        <button
+            class="control leave"
+            onclick="leaveCall()"
+            title="Lämna"
+        >
+            📞
+        </button>
+
+    </div>
+
+</div>
+
+
+<script>
+
+/*
+    ============================================
+    MY DISCORD
+    ============================================
+
+    Allt ligger i denna enda HTML-fil.
+
+    Chat och användare fungerar lokalt i
+    webbläsaren.
+
+    Kamera/skärm använder Web APIs.
+
+    För riktig multiplayer-röst krävs WebRTC.
+*/
+
+
+let myName = "";
+let currentChannel = "general";
+
+let inCall = false;
+let muted = false;
+let cameraOn = false;
+let screenSharing = false;
+
+let localStream = null;
+let screenStream = null;
+
+
+/* ============================================
+   START
+============================================ */
+
+function startApp() {
+
+    const input =
+        document.getElementById("nameInput");
+
+    myName =
+        input.value.trim();
+
+    if (!myName) {
+
+        alert("Skriv ett namn först!");
+
+        return;
+    }
+
+    document.getElementById("myUsername")
+        .textContent = myName;
+
+    document.getElementById("myAvatar")
+        .textContent =
+        myName.substring(0,2).toUpperCase();
+
+    document.getElementById("login")
+        .style.display = "none";
+
+}
+
+
+/* ENTER LOGIN */
+
+document.getElementById("nameInput")
+    .addEventListener("keydown", function(event) {
+
+        if (event.key === "Enter") {
+            startApp();
+        }
+
+    });
+
+
+/* ============================================
+   CHANNELS
+============================================ */
+
+function selectChannel(channel) {
+
+    currentChannel = channel;
+
+    document.getElementById("channelName")
+        .textContent = channel;
+
+    document
+        .querySelectorAll(".channel")
+        .forEach(channelElement => {
+
+            channelElement.classList.remove("active");
+
+        });
+
+    /*
+        Vi visar ett systemmeddelande
+        när man byter kanal.
+    */
+
+    addSystemMessage(
+        "Du gick till #" + channel
+    );
+
+}
+
+
+/* ============================================
+   CHAT
+============================================ */
+
+function sendMessage() {
+
+    const input =
+        document.getElementById("messageInput");
+
+    const text =
+        input.value.trim();
+
+    if (!text) return;
+
+    addMessage(
+        myName,
+        text,
+        new Date().toLocaleTimeString(
+            "sv-SE",
+            {
+                hour: "2-digit",
+                minute: "2-digit"
+            }
+        )
+    );
+
+    input.value = "";
+
+}
+
+
+function handleEnter(event) {
+
+    if (event.key === "Enter") {
+
+        event.preventDefault();
+
+        sendMessage();
+
+    }
+
+}
+
+
+function addMessage(
+    username,
+    text,
+    time
+) {
+
+    const chat =
+        document.getElementById("chat");
+
+    const message =
+        document.createElement("div");
+
+    message.className = "message";
+
+    const avatar =
+        escapeHTML(
+            username
+                .substring(0,2)
+                .toUpperCase()
+        );
+
+    message.innerHTML = `
+
+        <div class="message-avatar">
+            ${avatar}
+        </div>
+
+        <div>
+
+            <span class="message-name">
+                ${escapeHTML(username)}
+            </span>
+
+            <span class="message-time">
+                ${time}
+            </span>
+
+            <div class="message-text">
+                ${escapeHTML(text)}
+            </div>
+
+        </div>
+
+    `;
+
+    chat.appendChild(message);
+
+    chat.scrollTop =
+        chat.scrollHeight;
+
+}
+
+
+function addSystemMessage(text) {
+
+    const chat =
+        document.getElementById("chat");
+
+    const message =
+        document.createElement("div");
+
+    message.className =
+        "system-message";
+
+    message.textContent =
+        "ℹ️ " + text;
+
+    chat.appendChild(message);
+
+    chat.scrollTop =
+        chat.scrollHeight;
+
+}
+
+
+/* ============================================
+   CALL
+============================================ */
+
+function joinCall(channel) {
+
+    inCall = true;
+
+    document.getElementById("call")
+        .style.display = "block";
+
+    document.getElementById("callName")
+        .textContent = channel;
+
+    updateCallUsers();
+
+    addSystemMessage(
+        "Du gick med i 🔊 " + channel
+    );
+
+}
+
+
+function leaveCall() {
+
+    stopAllMedia();
+
+    inCall = false;
+
+    document.getElementById("call")
+        .style.display = "none";
+
+    addSystemMessage(
+        "Du lämnade callen."
+    );
+
+}
+
+
+function updateCallUsers() {
+
+    const container =
+        document.getElementById("callUsers");
+
+    container.innerHTML = "";
+
+    /*
+        För denna enkla version visas du
+        som deltagare.
+
+        När WebRTC/backend kopplas in kan
+        alla riktiga användare läggas här.
+    */
+
+    const user =
+        document.createElement("div");
+
+    user.className =
+        "call-user me" +
+        (muted ? " muted" : "");
+
+    user.innerHTML = `
+
+        <div class="call-avatar">
+            ${escapeHTML(
+                myName.substring(0,2)
+                    .toUpperCase()
+            )}
+        </div>
+
+        <div class="call-name">
+            ${escapeHTML(myName)}
+            ${muted ? " 🔇" : " 🎤"}
+        </div>
+
+    `;
+
+    container.appendChild(user);
+
+    document.getElementById("callCount")
+        .textContent =
+        "1 person";
+
+}
+
+
+/* ============================================
+   MICROPHONE
+============================================ */
+
+async function toggleMute() {
+
+    muted = !muted;
+
+    document.getElementById("muteButton")
+        .textContent =
+        muted ? "🔇" : "🎤";
+
+    document.getElementById("muteButton")
+        .classList.toggle(
+            "muted",
+            muted
+        );
+
+    if (!localStream) {
+
+        try {
+
+            localStream =
+                await navigator.mediaDevices
+                    .getUserMedia({
+                        audio: true,
+                        video: false
+                    });
+
+        } catch(error) {
+
+            muted = false;
+
+            alert(
+                "Kunde inte få tillgång till mikrofonen."
+            );
+
+            return;
+        }
+    }
+
+    localStream
+        .getAudioTracks()
+        .forEach(track => {
+
+            track.enabled = !muted;
+
+        });
+
+    updateCallUsers();
+
+}
+
+
+/* ============================================
+   CAMERA
+============================================ */
+
+async function toggleCamera() {
+
+    if (!cameraOn) {
+
+        try {
+
+            const stream =
+                await navigator.mediaDevices
+                    .getUserMedia({
+                        video: true,
+                        audio: true
+                    });
+
+            localStream = stream;
+
+            const video =
+                document.getElementById("video");
+
+            video.srcObject =
+                stream;
+
+            document.getElementById("videoArea")
+                .classList.add("active");
+
+            document.getElementById("cameraButton")
+                .classList.add("active");
+
+            cameraOn = true;
+
+        } catch(error) {
+
+            alert(
+                "Kunde inte starta kameran. Kontrollera webbläsarens behörighet."
+            );
+
+        }
+
+    } else {
+
+        localStream
+            ?.getVideoTracks()
+            .forEach(track => {
+                track.stop();
+            });
+
+        document.getElementById("video")
+            .srcObject = null;
+
+        document.getElementById("videoArea")
+            .classList.remove("active");
+
+        document.getElementById("cameraButton")
+            .classList.remove("active");
+
+        cameraOn = false;
+
+    }
+
+}
+
+
+/* ============================================
+   SCREEN SHARE / STREAM
+============================================ */
+
+async function toggleScreen() {
+
+    if (!screenSharing) {
+
+        try {
+
+            screenStream =
+                await navigator.mediaDevices
+                    .getDisplayMedia({
+                        video: true,
+                        audio: true
+                    });
+
+            document.getElementById("video")
+                .srcObject =
+                screenStream;
+
+            document.getElementById("videoArea")
+                .classList.add("active");
+
+            document.getElementById("screenButton")
+                .classList.add("active");
+
+            screenSharing = true;
+
+            const track =
+                screenStream.getVideoTracks()[0];
+
+            track.onended = () => {
+
+                stopScreen();
+
+            };
+
+        } catch(error) {
+
+            console.log(
+                "Skärmdelning avbröts."
+            );
+
+        }
+
+    } else {
+
+        stopScreen();
+
+    }
+
+}
+
+
+function stopScreen() {
+
+    if (screenStream) {
+
+        screenStream
+            .getTracks()
+            .forEach(track => {
+                track.stop();
+            });
+
+        screenStream = null;
+    }
+
+    screenSharing = false;
+
+    document.getElementById("screenButton")
+        .classList.remove("active");
+
+    if (cameraOn && localStream) {
+
+        document.getElementById("video")
+            .srcObject =
+            localStream;
+
+    } else {
+
+        document.getElementById("video")
+            .srcObject = null;
+
+        document.getElementById("videoArea")
+            .classList.remove("active");
+
+    }
+
+}
+
+
+/* ============================================
+   STOP MEDIA
+============================================ */
+
+function stopAllMedia() {
+
+    if (localStream) {
+
+        localStream
+            .getTracks()
+            .forEach(track => {
+                track.stop();
+            });
+
+        localStream = null;
+
+    }
+
+    if (screenStream) {
+
+        screenStream
+            .getTracks()
+            .forEach(track => {
+                track.stop();
+            });
+
+        screenStream = null;
+
+    }
+
+    cameraOn = false;
+    screenSharing = false;
+    muted = false;
+
+    document.getElementById("video")
+        .srcObject = null;
+
+    document.getElementById("videoArea")
+        .classList.remove("active");
+
+    document.getElementById("cameraButton")
+        .classList.remove("active");
+
+    document.getElementById("screenButton")
+        .classList.remove("active");
+
+    document.getElementById("muteButton")
+        .classList.remove("muted");
+
+    document.getElementById("muteButton")
+        .textContent = "🎤";
+
+}
+
+
+/* ============================================
+   SECURITY
+============================================ */
+
+function escapeHTML(text) {
+
+    const div =
+        document.createElement("div");
+
+    div.textContent =
+        text;
+
+    return div.innerHTML;
+
+}
+
+</script>
+
+</body>
+</html>

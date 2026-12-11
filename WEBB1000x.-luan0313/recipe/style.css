@@ -1,0 +1,12 @@
+.recipe-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+
+.card {
+
+}
+
+.card img {
+    width: 100%;
+}

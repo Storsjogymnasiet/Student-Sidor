@@ -1,0 +1,178 @@
+```html
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8">
+<title>Aim Trainer</title>
+
+<style>
+body{
+    margin:0;
+    background:#111;
+    color:white;
+    font-family:Arial;
+    text-align:center;
+}
+
+h1{
+    margin:15px;
+}
+
+#game{
+    position:relative;
+    width:900px;
+    height:550px;
+    max-width:95vw;
+    margin:auto;
+    background:#202020;
+    border:3px solid #555;
+    overflow:hidden;
+    cursor:crosshair;
+}
+
+.target{
+    position:absolute;
+    width:45px;
+    height:45px;
+    background:#e53935;
+    border-radius:50%;
+    transform:translate(-50%,-50%);
+    box-shadow:0 0 0 5px #fff;
+}
+
+#hud{
+    margin:10px;
+    font-size:20px;
+}
+
+button{
+    padding:10px 20px;
+    margin:5px;
+    border:0;
+    border-radius:5px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎯 Aim Trainer</h1>
+
+<div id="hud">
+    Poäng: <span id="score">0</span>
+    |
+    Missar: <span id="misses">0</span>
+    |
+    Tid: <span id="time">30</span>
+</div>
+
+<button onclick="startGame()">Starta</button>
+
+<div id="game"></div>
+
+<script>
+
+const game = document.getElementById("game");
+
+let score = 0;
+let misses = 0;
+let time = 30;
+let playing = false;
+let timer;
+
+function randomTarget(){
+
+    const target = document.createElement("div");
+
+    target.className = "target";
+
+    const x =
+        30 + Math.random() * (game.clientWidth - 60);
+
+    const y =
+        30 + Math.random() * (game.clientHeight - 60);
+
+    target.style.left = x + "px";
+    target.style.top = y + "px";
+
+    target.onclick = function(e){
+
+        e.stopPropagation();
+
+        if(!playing) return;
+
+        score++;
+
+        updateHUD();
+
+        target.remove();
+
+        randomTarget();
+    };
+
+    game.appendChild(target);
+}
+
+game.onclick = function(){
+
+    if(!playing) return;
+
+    misses++;
+
+    updateHUD();
+};
+
+function updateHUD(){
+
+    document.getElementById("score").textContent = score;
+    document.getElementById("misses").textContent = misses;
+}
+
+function startGame(){
+
+    clearInterval(timer);
+
+    game.innerHTML = "";
+
+    score = 0;
+    misses = 0;
+    time = 30;
+    playing = true;
+
+    updateHUD();
+
+    document.getElementById("time").textContent = time;
+
+    randomTarget();
+
+    timer = setInterval(function(){
+
+        time--;
+
+        document.getElementById("time").textContent = time;
+
+        if(time <= 0){
+
+            clearInterval(timer);
+
+            playing = false;
+
+            game.innerHTML = "";
+
+            alert(
+                "Match slut!\n\n" +
+                "Poäng: " + score +
+                "\nMissar: " + misses
+            );
+        }
+
+    },1000);
+}
+
+</script>
+
+</body>
+</html>
+```
+
