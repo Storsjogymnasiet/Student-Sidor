@@ -1,0 +1,39 @@
+body{
+    background-color: black;
+    color: rgb(255, 255, 255);
+    margin: 0;
+
+    font-family: cursive;
+    color: pink;
+}
+
+h1{
+    background-color: brown;
+    padding: 2%;
+    text-align: center;
+}
+
+
+main{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    text-align: center;
+}
+
+
+img{
+    margin: 2%;
+}
+
+
+.card:hover:hover{
+    filter: brightness(1,1);
+    color: aqua;
+    filter: opacity(5555);
+}
+
+
+
+

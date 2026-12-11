@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>trivia</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<header>
+    <h1>Christmas quiz</h1>
+</header>
+<body>
+    <main>
+    <section>
+        <h2>fråga 1</h2>
+        <p>Why is santa red?</p>
+        <div>
+            <input type="radio" name="santa" id="santa1">
+            <span>He drank jesus blood</span>
+            <br>
+
+            <input type="radio" name="santa" id="santa2">
+            <span>he scared of red so he wears it to over come his fear</span>
+            <br>
+
+            <input type="radio" name="santa" id="santa3">
+            <span>because of coke</span>
+            <br>
+        </div>
+    </section>
+    <section>
+        <h2>fråga 2</h2>
+        <p>Varför äter tomten gröt?</p>
+        <div>
+            <input type="radio" name="gröt" id="gröt1">
+            <span>hålla honom på gott humör</span>
+            <br>
+            <input type="radio" name="gröt" id="gröt2">
+            <span>för traditionen</span>
+            <br>
+            <input type="radio" name="gröt" id="gröt3">
+            <span>för att han tycker det ät gott</span>
+            <br>
+        </div>
+    </section>
+    <section>
+        <h2>fråga 3</h2>
+        <p>varför ät tomten så rund?</p>
+        <div>
+            <input type="radio" name="rund" id="rund1">
+            <span>han har en kudde som gör han rund</span>
+            <br>
+            <input type="radio" name="rund" id="rund2">
+            <span>han äter mycket gröt</span>
+            <br>
+            <input type="radio" name="rund" id="rund3">
+            <span>en reklam från 1930</span>
+            <br>
+        </div>
+    </section>
+
+    <button onclick="checkAnswers()">Lämna in</button>
+    <section id="resultHolder" style="display: none;">
+        <h2>Resultat</h2>
+        <p id="resultatText">Du fick xst rätt</p>
+    </section>
+    </main>
+</body>
+
+
+</html>
