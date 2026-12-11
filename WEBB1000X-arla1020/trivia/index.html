@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="sv">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivia</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h1>Trivia</h1>
+    </header>
+
+    <div class="card">
+        <section>
+            <h2>Fråga 1</h2>
+            <p>Hur många renar har tomten?</p>
+            <input type="radio" name="fråga1" id="renar1">
+            <span>8</span>
+            <br>
+            <input type="radio" name="fråga1" id="renar2">
+            <span>9</span>
+            <br>
+            <input type="radio" name="fråga1" id="renar3">
+            <span>7</span>
+            <br>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Fråga 2</h2>
+            <p>Hur gammal är tomten?</p>
+            <input type="radio" name="fråga2" id="ålder1">
+            <span>568</span>
+            <br>
+            <input type="radio" name="fråga2" id="ålder2">
+            <span>872</span>
+            <br>
+            <input type="radio" name="fråga2" id="ålder3">
+            <span>Har ingen bestämmd ålder</span>
+            <br>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Fråga 3</h2>
+            <p>Hur många gånger behöver du vika ett a4 papper för att det ska bli tjockare än avståndet till månen?</p>
+            <input type="radio" name="fråga3" id="vika1">
+            <span>89</span>
+            <br>
+            <input type="radio" name="fråga3" id="vika2">
+            <span>42</span>
+            <br>
+            <input type="radio" name="fråga3" id="vika3">
+            <span>25</span>
+            <br>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Fråga 4</h2>
+            <p>Hur många gånger behöver du dubbla 1kr för att få 1 miljon?</p>
+            <input type="radio" name="fråga4" id="dubbla1">
+            <span>20</span>
+            <br>
+            <input type="radio" name="fråga4" id="dubbla2">
+            <span>68</span>
+            <br>
+            <input type="radio" name="fråga4" id="dubbla3">
+            <span>17</span>
+            <br>
+        </section>
+
+        <section>
+            <h2>Fråga 5</h2>
+            <p>Vilken svensk stad får varje år en gigantisk halmbock som ofta blir utsatt för mordbrand?</p>
+            <input type="radio" name="fråga5" id="bock1">
+            <span>Gävle</span>
+            <br>
+            <input type="radio" name="fråga5" id="bock2">
+            <span>Hammarn</span>
+            <br>
+            <input type="radio" name="fråga5" id="bock3">
+            <span>Strömmsund</span>
+            <br>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Fråga 6</h2>
+            <p>Vad heter renen med den röda mulen?</p>
+            <input type="radio" name="fråga6" id="rudolf1">
+            <span>Mulen</span>
+            <br>
+            <input type="radio" name="fråga6" id="rudolf2">
+            <span>Rudolf</span>
+            <br>
+            <input type="radio" name="fråga6" id="rudolf3">
+            <span>Kurt</span>
+            <br>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Fråga 7</h2>
+            <p>Vad heter huvudpersonen i filmen Ensam hemma?</p>
+            <input type="radio" name="fråga7" id="ensam1">
+            <span>Adolf hittsam</span>
+            <br>
+            <input type="radio" name="fråga7" id="ensam2">
+            <span>Jort Lammert</span>
+            <br>
+            <input type="radio" name="fråga7" id="ensam3">
+            <span>Kevin McCallister</span>
+            <br>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Fråga 8</h2>
+            <p>Vilket land brukar räknas som julgranens ursprungsland?</p>
+            <input type="radio" name="fråga8" id="julgran1">
+            <span>Cypern</span>
+            <br>
+            <input type="radio" name="fråga8" id="julgran2">
+            <span>Spanien</span>
+            <br>
+            <input type="radio" name="fråga8" id="julgran3">
+            <span>Tyskland</span>
+            <br>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Fråga 9</h2>
+            <p>Vilken krydda är det som ger lussebullar sin gula färg?</p>
+            <input type="radio" name="fråga9" id="lussebulle1">
+            <span>Paprikapulver</span>
+            <br>
+            <input type="radio" name="fråga9" id="lussebulle2">
+            <span>Saffran</span>
+            <br>
+            <input type="radio" name="fråga9" id="lussebulle3">
+            <span>Basilika</span>
+            <br>
+        </section>
+
+        <hr>
+
+        <section>
+            <h2>Fråga 10</h2>
+            <p>Vad heter den gröna figuren som försöker förstöra julen?</p>
+            <input type="radio" name="fråga10" id="grön1">
+            <span>MrBean</span>
+            <br>
+            <input type="radio" name="fråga10" id="grön2">
+            <span>Claus</span>
+            <br>
+            <input type="radio" name="fråga10" id="grön3">
+            <span>Grinchen</span>
+            <br>
+        </section>
+        <hr>
+        <button onclick="checkAnswers()">Lämna in</button>
+        <p id="resultText"></p>
+
+        
+    </div>
+
+
+</body>
+
+</html>
