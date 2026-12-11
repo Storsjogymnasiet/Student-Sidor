@@ -24,3 +24,11 @@ header {
     border-radius: 5px;
     margin: 30px;
 }
+
+footer {
+    color: white;
+    background-color: darkred;
+    padding: 5px;
+    margin: 60px;
+    text-align: center;
+}
