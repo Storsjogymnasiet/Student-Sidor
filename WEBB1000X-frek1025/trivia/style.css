@@ -1,0 +1,26 @@
+body {
+    background-image: url("images/christmas202440-3888250433.jpg");
+}
+
+header {
+    background-color: darkred;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    border-radius: 5px;
+    margin: 30px;
+    font-size: 50px;
+}
+
+.question h1 {
+    text-align: left;
+}
+
+.question {
+    background-color: darkred;
+    color: white;
+    text-align: center;
+    padding: 5px;
+    border-radius: 5px;
+    margin: 30px;
+}

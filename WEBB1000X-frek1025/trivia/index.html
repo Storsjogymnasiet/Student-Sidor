@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>Välkommen till mitt Jultrivia!</header>
+    <main>
+        <div class="question">
+            <h1>Om Joel har en sten, vilken temperatur är isen väst om indien?</h1>
+            <label for="">15</label>
+            <input type="radio" name="ice" id="ice1">
+            <label for="">-7</label>
+            <input type="radio" name="ice" id="ice2">
+            <label for="">3</label>
+            <input type="radio" name="ice" id="ice3">
+        </div>
+
+        <div class="question">
+            <h1>Om tomten har ätit 466 kg tomtegröt, vad heter Saras första kusins hund?</h1>
+            <label for="">Maximus Meridius</label>
+            <input type="radio" name="dog" id="dog1">
+            <label for="">Bob</label>
+            <input type="radio" name="dog" id="dog2">
+            <label for="">Bertil</label>
+            <input type="radio" name="dog" id="dog3">
+        </div>
+
+        <div class="question">
+            <h1>Om en bil väger 13 kg, hur mycket kostar en jetmotor på temu under sommaren?</h1>
+            <label for="">66kr</label>
+            <input type="radio" name="price" id="price1">
+            <label for="">766kr</label>
+            <input type="radio" name="price" id="price2">
+            <label for="">-4kr</label>
+            <input type="radio" name="price" id="price3">
+        </div>
+
+        <div>
+            <button onclick="checkAnswers()">Klar</button>
+            <p id="points"></p>
+        </div>
+    </main>
+</body>
+</html>
