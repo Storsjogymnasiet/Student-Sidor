@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><h1>JULQUIZ</h1></header>
+    
+    <nav>
+        <h2>Fråga 1</h2>
+        <p>När tappa tomten oskulden?</p>
+        
+        <div class="center">
+            <label>1. <input type="radio" name="quation1" id="oskuld1">iår</label> <br>
+            <label>X.<input type="radio" name="quation1" id="oskuld2">yesterday</label> <br>
+            <label>2.<input type="radio" name="quation1" id="oskuld3">ititititi</label> <br>
+        </div>
+
+        <h2>Fråga 2</h2>
+        <p>Vad är omkretsen på tomtens kagge?</p>
+        
+        <div class="center">
+        <label>1. <input type="radio" name="fråga2" id="omkrets1">100cm</label> <br>
+        <label>X. <input type="radio" name="fråga2" id="omkrets2">En kvadratmeter</label> <br>
+        <label>2. <input type="radio" name="fråga2" id="omkrets3">Två Hästar</label> <br>
+        </div>
+        
+        <h2>Fråga 3</h2>
+        <p>Vad kommer du få för paket i år?</p>
+        
+        <div class="center">
+        <label>1. <input type="radio" name="fråga3" id="paket1">Kol</label> <br>
+        <label>X. <input type="radio" name="fråga3" id="paket2">Två Hundra</label> <br>
+        <label>2. <input type="radio" name="fråga3" id="paket3">En minigris</label> <br>
+        </div>
+        
+        <h2></h2>
+        <button onclick="checkAnswers()">Lämna in!</button>
+
+        <p>Antal rätt du har är: </p>
+        <p id="rättText">Du har så många rätt:</p>
+
+    </nav>
+
+    
+</body>
+</html>

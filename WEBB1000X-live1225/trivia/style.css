@@ -1,0 +1,45 @@
+body {
+    text-align: center;
+    background-image: url(https://i.pinimg.com/originals/da/8a/f5/da8af57be25f0d286cdac0bcef26f184.gif);
+}
+
+nav {
+    width: 50% ;background-color: rgb(216, 18, 18);
+    border-radius: 1cm;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    display: inline-block;
+    color: rgb(4, 56, 19);
+}
+
+div.center {
+    text-align: left;
+    padding-left: 40%;
+}
+
+header {
+            text-align: center;
+            font-weight: 900;
+            padding: 10px;
+            color: #038b23;
+            text-shadow:
+                -2px -2px 0 #000,
+                2px -2px 0 #000,
+                -2px 2px 0 #000,
+                2px 2px 0 #000,
+                -3px 0px 0 #000,
+                3px 0px 0 #000,
+                0px -3px 0 #000,
+                0px 3px 0 #000;
+        }
+button {
+    background-color: red;
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    display: inline-block;
+    font-size: 16px;
+    cursor: grab;
+    border-radius: 10px;
+}
