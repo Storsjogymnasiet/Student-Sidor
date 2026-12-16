@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jultrivia</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Jultrivia 2026!</h1>
+        <p>Hur mycket kan du egentligen om julen?</p>
+    </header>
+
+    <main>
+        <section class="quiz">
+            <h2>Testa dina julkunskaper!</h2>
+            <p class="intro">5 frågor om julen</p>
+
+            <form id="quizForm">
+
+                <div class="question">
+                    <h3>1. Vilket år sändes Kalle Anka och hans vänner önskar God Jul för första gången i svensk TV?
+                    </h3>
+                    <label><input type="radio" name="q1" value="0"> 1958</label>
+                    <label><input type="radio" name="q1" value="1"> 1960</label>
+                    <label><input type="radio" name="q1" value="0"> 1965</label>
+                </div>
+
+                <div class="question">
+                    <h3>2. Vilken stad sägs vara jultomtens hemstad i Finland?</h3>
+                    <input type="text" id="q2" placeholder="Skriv ditt svar här">
+                </div>
+
+                <div class="question">
+                    <h3>3. Vad heter huvudpersonen i filmen The Nightmare Before Christmas?</h3>
+                    <label><input type="radio" name="q3" value="0"> Victor Frankenstein</label>
+                    <label><input type="radio" name="q3" value="0"> Edward Scissorhands</label>
+                    <label><input type="radio" name="q3" value="1"> Jack Skellington</label>
+                </div>
+
+                <div class="question">
+                    <h3>4. Vilket datum firas Trettondedag jul?</h3>
+                    <input type="text" id="q4" placeholder="Skriv ditt svar här">
+                </div>
+
+                <div class="question">
+                    <h3>5. Vilket land förknippas särskilt med traditionen att placera en stjärna i toppen av julgranen?
+                    </h3>
+                    <label><input type="radio" name="q5" value="1"> Tyskland</label>
+                    <label><input type="radio" name="q5" value="0"> Frankrike</label>
+                    <label><input type="radio" name="q5" value="0"> Norge</label>
+                </div>
+
+                <button type="submit">Lämna in svaren</button>
+
+            </form>
+
+            <div id="resultat"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Ludde50%.corporation | © No copywright intended | All rights reserved until the year 3000</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
