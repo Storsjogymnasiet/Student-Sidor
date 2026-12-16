@@ -1,3 +1,7 @@
+let setup = null
+let delivery = null
+
+let savedJokes = []
 
 async function getJoke() {
 
@@ -5,19 +9,37 @@ async function getJoke() {
     const result = await response.json()
 
     if (result.type == "single") {
-        const delivery = "joke"
+        delivery = "joke"
     } else {
-        const setup = result.setup
-        const delivery = result.delivery
+        setup = result.setup
+        delivery = result.delivery
 
         document.getElementById("setup").textContent = setup
         document.getElementById("delivery").textContent = delivery
     }
-
-
 }
 
+function saveJoke(){
+    if (delivery == null) {
+        return
+    }
+
+    let joke = {
+        "type": "twopart",
+        "setup": setup,
+        "delivery" : delivery
+    }
+
+    savedJokes.push(joke)
+    localStorage.setItem("savedJokes", JSON.stringify(savedJokes))
+}
+
+
 document.getElementById("jokeButton").addEventListener("click", getJoke);
+document.getElementById("favoriteButton").addEventListener("click", saveJoke);
 
-
+savedJokes = JSON.parse(localStorage.getItem("savedJokes"))
+if (savedJokes == null) {
+    savedJokes = []
+}
 getJoke()
