@@ -1,0 +1,32 @@
+h1{
+    text-align: center;
+    font-size: 50px;
+    -webkit-text-stroke: 1px rgb(255, 255, 255);
+    font-family:'Courier New', Courier, monospace;
+    margin-top: 10%;
+    border: 2px solid black;
+    background-color: rgb(40, 152, 61);
+    padding: 20px;
+    box-shadow: 25px;
+}
+
+p{
+    text-align: center;
+    font-size: 25px;
+    margin: 4px;
+    font-family:monospace
+    
+}
+
+button {
+    display: block;
+    margin: 0 auto;
+    margin-top: 10px;
+    margin-top: 20px;
+    font-family:monospace;
+    font-size: 20px;
+    color:rgb(255, 255, 255);
+    -webkit-text-stroke: 0.5px rgb(0, 0, 0);
+    background-color: rgb(40, 152, 61);
+    
+}
