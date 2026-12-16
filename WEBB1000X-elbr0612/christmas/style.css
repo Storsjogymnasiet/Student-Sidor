@@ -1,0 +1,16 @@
+body {
+    text-align: center;
+    background-image: url("chris.gif");
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+   text-shadow:
+        2px 2px 4px black,
+        0 0 10px black;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+h1 {
+    color: white;
+    -webkit-text-stroke: 1.5px rgb(201, 8, 8);
+}

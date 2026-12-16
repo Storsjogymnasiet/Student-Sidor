@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h1> A quick Christmas quiz</h1>
+    <nav>
+        <h2 id="clickText">Eager for christmas presents</h2>
+
+        <button onclick="addClick()">clickHere to get some presents</button>
+    </nav>
+    <section>
+        <h2> Questions</h2>
+        <p>1. What colour is Rudolph's nose?</p>
+        <input type="radio" name="color" id="answer1">
+        <label for="">Red</label>
+        <br>
+        <input type="radio" name="color" id="">
+        <label for="">Blue</label>
+        <br>
+        <input type="radio" name="color" id="">
+        <label for="">Green</label>
+        <br>
+        <input type="radio" name="color" id="">
+        <label for=""> yellow</label>
+        <p id="result1">It was:</p>
+    </section>
+    <section>
+        <p>2. What does Santa travel in?</p>
+        <input type="radio" name="travel" id="">
+        <label for="">A train</label>
+        <br>
+        <input type="radio" name="travel" id="">
+        <label for="">A bus</label>
+        <br>
+        <input type="radio" name="travel" id="answer2">
+        <label for="">A sleigh</label>
+        <br>
+        <input type="radio" name="travel" id="">
+        <label for="">A plane</label>
+        <p id="result2">It was:</p>
+    </section>
+    <section>
+        <p>3. How many reindeer are in Santa's famous team, including Rudolph?</p>
+        <input type="radio" name="numbers" id="">
+        <label for="">8</label>
+        <br>
+        <input type="radio" name="numbers" id="answer3">
+        <label for="">9</label>
+        <br>
+        <input type="radio" name="numbers" id="">
+        <label for="">10</label>
+        <br>
+        <input type="radio" name="numbers" id="">
+        <label for="">11</label>
+        <p id="result3">It was:</p>
+    </section>
+    <section>
+        <p>4. Is Christmas celebrated on December 24th?</p>
+        <input type="radio" name="yesOrNo" id="">
+        <label for="">Yes</label>
+        <br>
+        <input type="radio" name="yesOrNo" id="answer4">
+        <label for="">No</label>
+        <p id="result4">It was:</p>
+    </section>
+
+    <button onclick="checkAnswers()">Done</button>
+
+</body>
+
+</html>
