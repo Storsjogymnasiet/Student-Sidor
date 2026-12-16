@@ -1,0 +1,30 @@
+
+h1 {
+    color: rgb(184, 168, 75);
+    display: flex;
+    justify-self: center;
+    font-size: 300%;
+
+}
+
+h3 {
+    color: rgb(184, 168, 75);
+    display: flex;
+    justify-self: center;
+    text-decoration: underline;
+}
+
+body {
+    background-image: url("ozzy_jul.jpg");
+    background-size: 50%;
+    background-repeat: repeat-x;
+}
+
+main {
+    background-color: rgb(57, 0, 0);
+    color: rgb(184, 168, 75);
+    display: grid;
+    justify-self: center;
+    grid-template-columns: 1fr ;
+    border-radius: 5%;
+}
