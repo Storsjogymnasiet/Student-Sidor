@@ -3,7 +3,7 @@ body {
 }
 
 h1 {
-    color: rgb(244, 242, 240);
+    color: beige;
     display: flex;
     justify-content: center;
     font-size: 300%;
@@ -12,7 +12,7 @@ h1 {
 }
 
 h3 {
-    color: rgb(244, 242, 240);
+    color: beige;
     background-color: rgb(35, 29, 84);
     padding: 2%;
     display: flex;
@@ -29,22 +29,30 @@ h3 {
 .card img {
     width: 80%;
     height: 70%;
-    display: grid;
-    margin-left: 10%;
     background-color: rgb(35, 29, 84);
-   justify-content: space-between;
+   padding: 3%;
+   display: flex;
+   justify-self: center;
     
 }
 
 .card h3 {
     display: flex;
    justify-self: center;
-   color: rgb(244, 242, 240);
+   color: beige;
+   background-color: rgb(35, 29, 84);
+   
 }
 
 .card p {
     display: flex;
     justify-self: center;
-    color: rgb(244, 242, 240);
+    
+    color: beige;
+    background-color: rgb(35, 29, 84);
+    padding: 3%;
+
 }
+
+
 

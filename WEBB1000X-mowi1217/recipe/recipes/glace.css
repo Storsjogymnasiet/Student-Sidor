@@ -6,76 +6,99 @@ body h1 {
     color: beige;
     display: flex;
     justify-self: center;
-   
+    font-family: 'Times New Roman', Times, serif;
 }
 
 .beskriving p {
     color: rgb(100, 204, 159);
     background-color: rgb(25, 51, 31);
    justify-items: center;
+   font-family: 'Times New Roman', Times, serif;
   
 }
 
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
 
 .beskriving h4 {
     color: beige;
     font-size: 150%;
-   
+   font-family: 'Times New Roman', Times, serif;
 }
 .beskriving {
        background-color: rgb(36, 36, 36);
        padding: 5%;
 }
 body { 
-    display: grid;
-    grid-template-columns: 40% 60%;
     padding: 5%;
     margin-top: 5%;
-  
 }
 
-img {
-    padding: 10px;
+.ingridienser {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
 }
 
 .Botten {
     color: beige;
-
+    background-color: rgb(33, 33, 33);
+    margin-right: 10px;
+    font-family: 'Times New Roman', Times, serif;
 }
 .Botten p {
     background-color: rgb(36, 36, 36);
 }
 
-.Botten h3 {
-    background-color: rgb(36, 36, 36);
+.Botten h1 {
+    display: flex;
+    justify-self: center;
 }
+
 .Botten h4 {
     background-color: rgb(36, 36, 36);
 }
 
-.Botten h1 {
-    background-color: rgb(36, 36, 36);
-}
 
 .Fyllning {
     color: beige;
+    background-color: rgb(33, 33, 33);
+    font-family: 'Times New Roman', Times, serif;
 }
 .Fyllning p {
     background-color: rgb(36, 36, 36);
 }
-.Fyllning h3 { 
-    background-color: rgb(36, 36, 36);
-}
+
 .maräng {
     color: beige;
+    background-color: rgb(33, 33, 33);
+    font-family: 'Times New Roman', Times, serif;
     
 }
 .maräng p {
     background-color: rgb(36, 36, 36);
 }
 
-.maräng h3 {
-    background-color: rgb(36, 36, 36);
+.utförande {
+    color: beige;
+    background-color: rgb(33, 33, 33);
+    padding-left: 10px;
+    font-family: 'Times New Roman', Times, serif;
 }
+
+.utförande p {
+    background-color: rgb(36, 36, 36);
+    font-size: 125%;
+    margin-top: 5%;
+}
+
+.utförande h1 { 
+    display: flex;
+    justify-self: center;
+}
+
+
+
 
 
