@@ -1,0 +1,7 @@
+body {
+    background-image: url("/trivia/images/background.png");
+    background-size: cover;
+    background-repeat: no-repeat;
+    text-align: center;
+    color: white;
+}
