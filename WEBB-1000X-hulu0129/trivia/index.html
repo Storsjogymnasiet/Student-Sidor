@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>trivia</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1>JUL Trivia</h1>
+    </header>
+    
+    <main>
+        <section class="frågor">
+            <div class="fråga">
+                <div class="frågan">
+                     <h2>Fråga 1!</h2>
+                     <p>Vilken dag firar vi i Sverige julen?</p>
+                     <input type="text" name="" id="tjugofyraInput">
+                     <button onClick="checkResult()">kontrollera ditt svar</button>
+                     <p id="tjugofyraResult">Du har ...</p>
+                     <br>
+                </div>
+
+                <div class="frågan">
+                     <h2>Fråga 2!</h2>
+                     <p>Vad kollar man alltid på under julen?</p>
+                     <input type="text" name="" id="kalleInput">
+                     <button onClick="ankaResult()">kontrollera ditt svar</button>
+                     <p id="kalleResult">Du har ...</p>
+                     <br>
+                     
+                </div>
+                <div class="frågan">
+                     <h2>Fråga 3</h2>
+                     <p>Vilket företag gjorde tomten känd som en fet man som klär sig i rött?</p>
+                     <input type="text" name="" id="colaInput">
+                     <button onClick=tomteResult()>kontrollera ditt svar</button>
+                     <p id="colaResult">Du har ...</p>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

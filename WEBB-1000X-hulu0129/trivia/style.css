@@ -1,0 +1,14 @@
+header{
+    text-align: center;
+}
+
+body{
+    background-image: url(img/image.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: red;
+}
+
+main{
+    text-align: center;    
+}
