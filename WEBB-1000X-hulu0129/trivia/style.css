@@ -7,8 +7,12 @@ body{
     background-repeat: no-repeat;
     background-size: cover;
     color: red;
+    
 }
 
 main{
     text-align: center;    
+}
+h2,p{
+    text-shadow: 0 0 1px #000, 0 0 1px #000;
 }
