@@ -1,14 +1,79 @@
-body{
+@font-face {
+  font-family: christmasFont; /* set name */
+  src: url(Lucy\ Said\ Ok\ Personal\ Use.ttf); /* url of the font */
+}
+
+body {
     background-image: url("jul.png");
     background-size: cover;
     background-repeat: no-repeat;
+    background-color: rgb(0, 0, 173);
+
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
 }
-h1{
+
+h1, h2, p {
     color: rgb(255, 255, 255);
+    text-shadow: 2px 2px 5px #00000080;
+    text-align: center;
 }
-p{
+
+h1, h2 {
+    font-family: christmasFont;
     color: red;
 }
-h2{
-    color: red;
+
+section {
+    width: 50%;
+    margin: 0 auto;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+input {
+    width: 30%;
+    color: rgb(0, 0, 0);
+    border: 2px;
+    border: solid rgb(0, 0, 0);
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+input:hover {
+    transform: scale(1.06);
+    box-shadow: 0 6px 18px rgb(255, 0, 0);
+}
+
+
+.sbutton {
+    margin: 0 auto;
+    display: block;
+}
+
+button {
+    color: rgb(0, 0, 0);
+    border: 2px;
+    border: solid rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 10px 20px;
+    font-size: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+button:hover {
+    transform: scale(1.06);
+    box-shadow: 0 6px 18px rgb(34, 255, 0);
+}
+
+button:active {
+    transform: scale(0.96);
 }
