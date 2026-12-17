@@ -1,6 +1,20 @@
 body{
-    background-color: #165B33;
+    background-image:url(https://7708115b50.cbaul-cdnwnd.com/818fdb673673c06341ed7e49b0a1cf04/200000068-cc7efcc7f1/jul%20harry.jpeg)
 }
 h2{
-color: #B3000C;
+color: #B01B2E;
 }
+button{
+    background-color: #EDBB26;
+    color: #2F3E46;
+}
+h1{
+    color: #C5A059;
+}
+main{
+    background-color: #0A481E;
+    unicode-bidi: isolate;
+    border-radius: 12px;
+        display: block;
+}
+
