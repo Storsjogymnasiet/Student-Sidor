@@ -7,6 +7,8 @@ function checkAnswers() {
     const gift = document.getElementById("question2.3")
     const könssjukdomar = document.getElementById("könssjukdomar")
     const bodycount = document.getElementById("bodycount")
+    const riktigt = document.getElementById("riktigt")
+    const nissar = document.getElementById("nissar")
 
     let points = 0;
 
@@ -22,13 +24,23 @@ function checkAnswers() {
         points++;
     }
 
-    if (bodycount.value == 1) {
+    if (bodycount.value == 21) {
+        points++;
+    }
+
+    if (riktigt.value.toLowerCase() == "ja") {
+
+        points++;
+    }
+
+    if (nissar.value == 420) {
+
         points++;
     }
 
     resultHolder.style.display = "block";
-    
+
     resultText.textContent = `Du fick ${points}st rätt!`
 
-    
+
 }

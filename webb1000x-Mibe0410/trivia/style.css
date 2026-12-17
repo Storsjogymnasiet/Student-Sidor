@@ -26,18 +26,22 @@ main {
 section {
     padding: 30px;
     border-radius: 12px;
-    background-color: burlywood;
+    
+    background-image: url(https://tse1.mm.bing.net/th/id/OIP.EGHgTRUTxBor3SfLEqCpxAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3);
+
+    margin-top: 20px;
+    margin-bottom: 20px;
 
 
 }
 
-header{
+header {
 
-    background-color: burlywood;
+    background-color: white;
     border-color: brown;
     border-radius: 12px;
     padding: 30px;
-    
+
 
 }
 
@@ -53,29 +57,30 @@ h1 {
 
 h2 {
     margin-top: 1em;
-    color: brown;
-    
+    color: white;
+
 }
 
 hr {
     border: 1px solid brown;
 }
 
-p{
+p {
 
-    color: brown;
-   
+    color: white;
+
 
 }
 
-input, span{
+input,
+span {
 
     color: brown;
-   
+
 }
 
 button {
-    background-color: burlywood;
+    background-color: white;
     border: none;
 
     padding: 1rem;
@@ -86,6 +91,9 @@ button {
     display: block;
 
     margin-bottom: 30px;
+    margin-top: 30px;
+
+
 }
 
 button:hover {
